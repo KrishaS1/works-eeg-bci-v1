@@ -20,13 +20,20 @@ python scripts/load_and_preprocess_eeg.py
 
 ## S01 Cyton recordings
 
-**Not published yet.** The download link and checksum will be listed here.
+Download from the [S01 EEG data release](https://github.com/KrishaS1/works-eeg-bci-v1/releases/tag/data-v1).
 
 | Item | Value |
 |---|---|
-| File | `S01_eeg_data.zip` |
-| Link | to be added |
-| SHA-256 | to be added |
+| File | [`S01_eeg_data.zip`](https://github.com/KrishaS1/works-eeg-bci-v1/releases/download/data-v1/S01_eeg_data.zip) (397 MB) |
+| SHA-256 | `58eb0716b1165ffd189ba3b4a0f7e8bf1388b42d2b480a618e525eb82781e0d7` |
+
+Check the download before unzipping. The printed value must match the one above (letter case does not matter). On Windows:
+
+```powershell
+Get-FileHash S01_eeg_data.zip -Algorithm SHA256
+```
+
+On macOS or Linux, run `shasum -a 256 S01_eeg_data.zip`.
 
 Unzip it into the **repository root**. It creates:
 
