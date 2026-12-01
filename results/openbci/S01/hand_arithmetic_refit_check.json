@@ -1,0 +1,119 @@
+{
+  "created": "2026-11-15T12:07:27",
+  "note": "Development data only; 40 pilot trials, SE about 0.08. recall_0 = RIGHT HAND, recall_1 = SUBTRACT. Rows 2 and 4 are transductive. tangent_svm is the mean and range over 5 tuning seeds.",
+  "rows": {
+    "1_same_day_train_ref": "train 11/14 13:15, training-day reference",
+    "2_same_day_own_ref": "train 11/14 13:15, pilot aligned on its own 40 trials",
+    "3_other_day_train_ref": "train 11/15, training-day reference",
+    "4_other_day_own_ref": "train 11/15, pilot aligned on its own 40 trials",
+    "5_pilot_lobo": "leave one block out inside the pilot (2 blocks)"
+  },
+  "sessions": {
+    "pilot": "2026-11-14_10-00-37_right_subtraction",
+    "11-14": "2026-11-14_13-15-10_right_sub_train1",
+    "11-15": "2026-11-15_11-20-52_righ_sub_train2"
+  },
+  "results": {
+    "tangent_svm": {
+      "1_same_day_train_ref": {
+        "ba": 0.735,
+        "ba_min": 0.675,
+        "ba_max": 0.775,
+        "recall_0": 0.63,
+        "recall_1": 0.84,
+        "se": 0.064,
+        "n_seeds": 5
+      },
+      "2_same_day_own_ref": {
+        "ba": 0.765,
+        "ba_min": 0.725,
+        "ba_max": 0.825,
+        "recall_0": 0.61,
+        "recall_1": 0.92,
+        "se": 0.062,
+        "n_seeds": 5
+      },
+      "3_other_day_train_ref": {
+        "ba": 0.7,
+        "ba_min": 0.625,
+        "ba_max": 0.725,
+        "recall_0": 0.63,
+        "recall_1": 0.77,
+        "se": 0.067,
+        "n_seeds": 5
+      },
+      "4_other_day_own_ref": {
+        "ba": 0.735,
+        "ba_min": 0.7,
+        "ba_max": 0.75,
+        "recall_0": 0.72,
+        "recall_1": 0.75,
+        "se": 0.07,
+        "n_seeds": 5
+      },
+      "5_pilot_lobo": {
+        "ba": 0.68,
+        "ba_min": 0.625,
+        "ba_max": 0.75,
+        "recall_0": 0.63,
+        "recall_1": 0.73,
+        "se": 0.073,
+        "n_seeds": 5
+      }
+    },
+    "tangent_lda": {
+      "1_same_day_train_ref": {
+        "ba": 0.775,
+        "ba_min": 0.775,
+        "ba_max": 0.775,
+        "recall_0": 0.65,
+        "recall_1": 0.9,
+        "se": 0.063,
+        "n_seeds": 1
+      },
+      "2_same_day_own_ref": {
+        "ba": 0.75,
+        "ba_min": 0.75,
+        "ba_max": 0.75,
+        "recall_0": 0.6,
+        "recall_1": 0.9,
+        "se": 0.064,
+        "n_seeds": 1
+      },
+      "3_other_day_train_ref": {
+        "ba": 0.75,
+        "ba_min": 0.75,
+        "ba_max": 0.75,
+        "recall_0": 0.8,
+        "recall_1": 0.7,
+        "se": 0.068,
+        "n_seeds": 1
+      },
+      "4_other_day_own_ref": {
+        "ba": 0.775,
+        "ba_min": 0.775,
+        "ba_max": 0.775,
+        "recall_0": 0.8,
+        "recall_1": 0.75,
+        "se": 0.066,
+        "n_seeds": 1
+      },
+      "5_pilot_lobo": {
+        "ba": 0.675,
+        "ba_min": 0.675,
+        "ba_max": 0.675,
+        "recall_0": 0.65,
+        "recall_1": 0.7,
+        "se": 0.074,
+        "n_seeds": 1
+      }
+    }
+  },
+  "distances": {
+    "pilot_vs_train1_11-14": 1.124,
+    "pilot_vs_train2_11-15": 1.019,
+    "train1_vs_train2": 1.141,
+    "power_ratio_pilot_over_train1_blocks2-6": 1.974,
+    "power_ratio_pilot_over_train2_blocks2-6": 1.692
+  }
+}

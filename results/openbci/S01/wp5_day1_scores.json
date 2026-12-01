@@ -1,0 +1,154 @@
+{
+  "2026-11-14_09-45-08_righhand_feet": {
+    "cue_set": "right_hand_feet_imagery",
+    "labels": {
+      "FISTS": "RIGHT HAND",
+      "FEET": "FEET"
+    },
+    "n": 40,
+    "blocks": [
+      1,
+      2
+    ],
+    "artifact_trials": 0,
+    "seed": 899744243,
+    "c1_baseline": {
+      "ba": 0.475,
+      "se": 0.0764,
+      "n": 40,
+      "correct": 19,
+      "recall_0": 0.35,
+      "recall_1": 0.6,
+      "per_block_accuracy": {
+        "1": 0.65,
+        "2": 0.3
+      }
+    },
+    "c4b_win_1_4": {
+      "ba": 0.45,
+      "se": 0.075,
+      "n": 40,
+      "correct": 18,
+      "recall_0": 0.3,
+      "recall_1": 0.6,
+      "per_block_accuracy": {
+        "1": 0.6,
+        "2": 0.3
+      }
+    }
+  },
+  "2026-11-14_09-53-17_righlefthand": {
+    "cue_set": "left_right_hand_imagery",
+    "labels": {
+      "FISTS": "RIGHT HAND",
+      "FEET": "LEFT HAND"
+    },
+    "n": 40,
+    "blocks": [
+      1,
+      2
+    ],
+    "artifact_trials": 0,
+    "seed": 435773762,
+    "c1_baseline": {
+      "ba": 0.625,
+      "se": 0.074,
+      "n": 40,
+      "correct": 25,
+      "recall_0": 0.75,
+      "recall_1": 0.5,
+      "per_block_accuracy": {
+        "1": 0.65,
+        "2": 0.6
+      }
+    },
+    "c4b_win_1_4": {
+      "ba": 0.625,
+      "se": 0.0764,
+      "n": 40,
+      "correct": 25,
+      "recall_0": 0.65,
+      "recall_1": 0.6,
+      "per_block_accuracy": {
+        "1": 0.65,
+        "2": 0.6
+      }
+    }
+  },
+  "2026-11-14_10-00-37_right_subtraction": {
+    "cue_set": "hand_arithmetic",
+    "labels": {
+      "FISTS": "RIGHT HAND",
+      "FEET": "SUBTRACT"
+    },
+    "n": 40,
+    "blocks": [
+      1,
+      2
+    ],
+    "artifact_trials": 0,
+    "seed": 191992657,
+    "c1_baseline": {
+      "ba": 0.75,
+      "se": 0.0666,
+      "n": 40,
+      "correct": 30,
+      "recall_0": 0.65,
+      "recall_1": 0.85,
+      "per_block_accuracy": {
+        "1": 0.75,
+        "2": 0.75
+      }
+    },
+    "c4b_win_1_4": {
+      "ba": 0.55,
+      "se": 0.0771,
+      "n": 40,
+      "correct": 22,
+      "recall_0": 0.45,
+      "recall_1": 0.65,
+      "per_block_accuracy": {
+        "1": 0.55,
+        "2": 0.55
+      }
+    }
+  },
+  "2026-11-14_10-08-18_fist_feet": {
+    "cue_set": "fists_feet_imagery",
+    "labels": {
+      "FISTS": "FISTS",
+      "FEET": "FEET"
+    },
+    "n": 40,
+    "blocks": [
+      1,
+      2
+    ],
+    "artifact_trials": 0,
+    "seed": 584025620,
+    "c1_baseline": {
+      "ba": 0.425,
+      "se": 0.065,
+      "n": 40,
+      "correct": 17,
+      "recall_0": 0.15,
+      "recall_1": 0.7,
+      "per_block_accuracy": {
+        "1": 0.45,
+        "2": 0.4
+      }
+    },
+    "c4b_win_1_4": {
+      "ba": 0.5,
+      "se": 0.0565,
+      "n": 40,
+      "correct": 20,
+      "recall_0": 0.85,
+      "recall_1": 0.15,
+      "per_block_accuracy": {
+        "1": 0.5,
+        "2": 0.5
+      }
+    }
+  }
+}

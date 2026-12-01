@@ -1,0 +1,371 @@
+{
+  "created": "2026-11-15T11:46:41",
+  "note": "Development data only (the two hand_arithmetic train days). Train on one day, test on the other; the test day's block 1 (10 + 10) is the calibration block and blocks 2-6 (100 trials) are scored in every method. recall_0 = RIGHT HAND, recall_1 = SUBTRACT. own_ref_all is transductive and not deployable.",
+  "sessions": {
+    "11-14": "2026-11-14_13-15-10_right_sub_train1",
+    "11-15": "2026-11-15_11-20-52_righ_sub_train2"
+  },
+  "methods": [
+    "train_ref",
+    "block1_unlabelled",
+    "block1_labelled_shift",
+    "block1_labelled_refit",
+    "own_ref_all"
+  ],
+  "classifiers": [
+    "tangent_svm",
+    "tangent_lda",
+    "csp_lda",
+    "mdm"
+  ],
+  "results": {
+    "11-14->11-15": {
+      "tangent_svm": {
+        "train_ref": {
+          "ba": 0.56,
+          "se": 0.0379,
+          "n": 100,
+          "correct": 56,
+          "recall_0": 0.88,
+          "recall_1": 0.24
+        },
+        "block1_unlabelled": {
+          "ba": 0.55,
+          "se": 0.0212,
+          "n": 100,
+          "correct": 55,
+          "recall_0": 0.1,
+          "recall_1": 1.0
+        },
+        "block1_labelled_shift": {
+          "ba": 0.59,
+          "se": 0.03,
+          "n": 100,
+          "correct": 59,
+          "recall_0": 0.2,
+          "recall_1": 0.98,
+          "line": 0.337
+        },
+        "block1_labelled_refit": {
+          "ba": 0.63,
+          "se": 0.037,
+          "n": 100,
+          "correct": 63,
+          "recall_0": 0.32,
+          "recall_1": 0.94
+        },
+        "own_ref_all": {
+          "ba": 0.63,
+          "se": 0.0424,
+          "n": 100,
+          "correct": 63,
+          "recall_0": 0.4,
+          "recall_1": 0.86
+        }
+      },
+      "tangent_lda": {
+        "train_ref": {
+          "ba": 0.62,
+          "se": 0.0365,
+          "n": 100,
+          "correct": 62,
+          "recall_0": 0.94,
+          "recall_1": 0.3
+        },
+        "block1_unlabelled": {
+          "ba": 0.57,
+          "se": 0.0245,
+          "n": 100,
+          "correct": 57,
+          "recall_0": 0.14,
+          "recall_1": 1.0
+        },
+        "block1_labelled_shift": {
+          "ba": 0.58,
+          "se": 0.0259,
+          "n": 100,
+          "correct": 58,
+          "recall_0": 0.16,
+          "recall_1": 1.0,
+          "line": 0.274
+        },
+        "block1_labelled_refit": {
+          "ba": 0.57,
+          "se": 0.0277,
+          "n": 100,
+          "correct": 57,
+          "recall_0": 0.16,
+          "recall_1": 0.98
+        },
+        "own_ref_all": {
+          "ba": 0.69,
+          "se": 0.0437,
+          "n": 100,
+          "correct": 69,
+          "recall_0": 0.54,
+          "recall_1": 0.84
+        }
+      },
+      "csp_lda": {
+        "train_ref": {
+          "ba": 0.5,
+          "se": 0.014,
+          "n": 100,
+          "correct": 50,
+          "recall_0": 0.98,
+          "recall_1": 0.02
+        },
+        "block1_unlabelled": {
+          "ba": 0.57,
+          "se": 0.0245,
+          "n": 100,
+          "correct": 57,
+          "recall_0": 0.14,
+          "recall_1": 1.0
+        },
+        "block1_labelled_shift": {
+          "ba": 0.57,
+          "se": 0.0277,
+          "n": 100,
+          "correct": 57,
+          "recall_0": 0.16,
+          "recall_1": 0.98,
+          "line": 0.257
+        },
+        "block1_labelled_refit": {
+          "ba": 0.57,
+          "se": 0.0245,
+          "n": 100,
+          "correct": 57,
+          "recall_0": 0.14,
+          "recall_1": 1.0
+        },
+        "own_ref_all": {
+          "ba": 0.61,
+          "se": 0.044,
+          "n": 100,
+          "correct": 61,
+          "recall_0": 0.4,
+          "recall_1": 0.82
+        }
+      },
+      "mdm": {
+        "train_ref": {
+          "ba": 0.72,
+          "se": 0.0447,
+          "n": 100,
+          "correct": 72,
+          "recall_0": 0.68,
+          "recall_1": 0.76
+        },
+        "block1_unlabelled": {
+          "ba": 0.57,
+          "se": 0.0305,
+          "n": 100,
+          "correct": 57,
+          "recall_0": 0.18,
+          "recall_1": 0.96
+        },
+        "block1_labelled_shift": {
+          "ba": 0.66,
+          "se": 0.0382,
+          "n": 100,
+          "correct": 66,
+          "recall_0": 0.38,
+          "recall_1": 0.94,
+          "line": 0.052
+        },
+        "block1_labelled_refit": {
+          "ba": 0.57,
+          "se": 0.0305,
+          "n": 100,
+          "correct": 57,
+          "recall_0": 0.18,
+          "recall_1": 0.96
+        },
+        "own_ref_all": {
+          "ba": 0.67,
+          "se": 0.041,
+          "n": 100,
+          "correct": 67,
+          "recall_0": 0.44,
+          "recall_1": 0.9
+        }
+      }
+    },
+    "11-15->11-14": {
+      "tangent_svm": {
+        "train_ref": {
+          "ba": 0.72,
+          "se": 0.0445,
+          "n": 100,
+          "correct": 72,
+          "recall_0": 0.66,
+          "recall_1": 0.78
+        },
+        "block1_unlabelled": {
+          "ba": 0.59,
+          "se": 0.0324,
+          "n": 100,
+          "correct": 59,
+          "recall_0": 0.96,
+          "recall_1": 0.22
+        },
+        "block1_labelled_shift": {
+          "ba": 0.6,
+          "se": 0.0332,
+          "n": 100,
+          "correct": 60,
+          "recall_0": 0.96,
+          "recall_1": 0.24,
+          "line": -0.112
+        },
+        "block1_labelled_refit": {
+          "ba": 0.63,
+          "se": 0.04,
+          "n": 100,
+          "correct": 63,
+          "recall_0": 0.9,
+          "recall_1": 0.36
+        },
+        "own_ref_all": {
+          "ba": 0.72,
+          "se": 0.0427,
+          "n": 100,
+          "correct": 72,
+          "recall_0": 0.86,
+          "recall_1": 0.58
+        }
+      },
+      "tangent_lda": {
+        "train_ref": {
+          "ba": 0.73,
+          "se": 0.0444,
+          "n": 100,
+          "correct": 73,
+          "recall_0": 0.74,
+          "recall_1": 0.72
+        },
+        "block1_unlabelled": {
+          "ba": 0.62,
+          "se": 0.0382,
+          "n": 100,
+          "correct": 62,
+          "recall_0": 0.92,
+          "recall_1": 0.32
+        },
+        "block1_labelled_shift": {
+          "ba": 0.59,
+          "se": 0.0365,
+          "n": 100,
+          "correct": 59,
+          "recall_0": 0.92,
+          "recall_1": 0.26,
+          "line": 0.546
+        },
+        "block1_labelled_refit": {
+          "ba": 0.6,
+          "se": 0.0402,
+          "n": 100,
+          "correct": 60,
+          "recall_0": 0.88,
+          "recall_1": 0.32
+        },
+        "own_ref_all": {
+          "ba": 0.72,
+          "se": 0.0447,
+          "n": 100,
+          "correct": 72,
+          "recall_0": 0.76,
+          "recall_1": 0.68
+        }
+      },
+      "csp_lda": {
+        "train_ref": {
+          "ba": 0.7,
+          "se": 0.0402,
+          "n": 100,
+          "correct": 70,
+          "recall_0": 0.48,
+          "recall_1": 0.92
+        },
+        "block1_unlabelled": {
+          "ba": 0.68,
+          "se": 0.046,
+          "n": 100,
+          "correct": 68,
+          "recall_0": 0.76,
+          "recall_1": 0.6
+        },
+        "block1_labelled_shift": {
+          "ba": 0.69,
+          "se": 0.0457,
+          "n": 100,
+          "correct": 69,
+          "recall_0": 0.76,
+          "recall_1": 0.62,
+          "line": -0.186
+        },
+        "block1_labelled_refit": {
+          "ba": 0.67,
+          "se": 0.0462,
+          "n": 100,
+          "correct": 67,
+          "recall_0": 0.76,
+          "recall_1": 0.58
+        },
+        "own_ref_all": {
+          "ba": 0.68,
+          "se": 0.046,
+          "n": 100,
+          "correct": 68,
+          "recall_0": 0.76,
+          "recall_1": 0.6
+        }
+      },
+      "mdm": {
+        "train_ref": {
+          "ba": 0.58,
+          "se": 0.046,
+          "n": 100,
+          "correct": 58,
+          "recall_0": 0.76,
+          "recall_1": 0.4
+        },
+        "block1_unlabelled": {
+          "ba": 0.63,
+          "se": 0.0482,
+          "n": 100,
+          "correct": 63,
+          "recall_0": 0.66,
+          "recall_1": 0.6
+        },
+        "block1_labelled_shift": {
+          "ba": 0.62,
+          "se": 0.0485,
+          "n": 100,
+          "correct": 62,
+          "recall_0": 0.62,
+          "recall_1": 0.62,
+          "line": -0.029
+        },
+        "block1_labelled_refit": {
+          "ba": 0.63,
+          "se": 0.0478,
+          "n": 100,
+          "correct": 63,
+          "recall_0": 0.7,
+          "recall_1": 0.56
+        },
+        "own_ref_all": {
+          "ba": 0.62,
+          "se": 0.0475,
+          "n": 100,
+          "correct": 62,
+          "recall_0": 0.72,
+          "recall_1": 0.52
+        }
+      }
+    }
+  }
+}

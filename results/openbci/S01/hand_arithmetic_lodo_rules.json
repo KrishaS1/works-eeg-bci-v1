@@ -1,0 +1,102 @@
+{
+ "tangent_lda|baseline": {
+  "t14_first10": 0.623,
+  "t14_own": 0.7083,
+  "t15_first10": 0.7712,
+  "t15_own": 0.75,
+  "t18_first10": 0.5091,
+  "t18_own": 0.625,
+  "mean_first10": 0.634,
+  "mean_own": 0.694
+ },
+ "tangent_lda|outlier": {
+  "t14_first10": 0.6412,
+  "t14_own": 0.7083,
+  "t15_first10": 0.7612,
+  "t15_own": 0.7333,
+  "t18_first10": 0.7273,
+  "t18_own": 0.7417,
+  "mean_first10": 0.71,
+  "mean_own": 0.728
+ },
+ "tangent_lda|robust_ref": {
+  "t14_first10": 0.623,
+  "t14_own": 0.7083,
+  "t15_first10": 0.7622,
+  "t15_own": 0.75,
+  "t18_first10": 0.6727,
+  "t18_own": 0.6833,
+  "mean_first10": 0.686,
+  "mean_own": 0.714
+ },
+ "tangent_lda|power_rule": {
+  "t14_first10": 0.6227,
+  "t14_own": 0.6917,
+  "t15_first10": 0.7245,
+  "t15_own": 0.75,
+  "t18_first10": 0.5091,
+  "t18_own": 0.65,
+  "mean_first10": 0.619,
+  "mean_own": 0.697
+ },
+ "tangent_lda|stretch": {
+  "t14_first10": 0.6508,
+  "t14_own": 0.7167,
+  "t15_first10": 0.7536,
+  "t15_own": 0.7667,
+  "t18_first10": 0.6545,
+  "t18_own": 0.7,
+  "mean_first10": 0.686,
+  "mean_own": 0.728
+ },
+ "tangent_svm|baseline": {
+  "t14_first10": 0.6035,
+  "t14_own": 0.7083,
+  "t15_first10": 0.6673,
+  "t15_own": 0.7833,
+  "t18_first10": 0.5909,
+  "t18_own": 0.625,
+  "mean_first10": 0.621,
+  "mean_own": 0.706
+ },
+ "tangent_svm|outlier": {
+  "t14_first10": 0.5661,
+  "t14_own": 0.7,
+  "t15_first10": 0.754,
+  "t15_own": 0.7417,
+  "t18_first10": 0.7364,
+  "t18_own": 0.675,
+  "mean_first10": 0.686,
+  "mean_own": 0.706
+ },
+ "tangent_svm|robust_ref": {
+  "t14_first10": 0.5946,
+  "t14_own": 0.7333,
+  "t15_first10": 0.6776,
+  "t15_own": 0.7583,
+  "t18_first10": 0.7273,
+  "t18_own": 0.6667,
+  "mean_first10": 0.666,
+  "mean_own": 0.719
+ },
+ "tangent_svm|power_rule": {
+  "t14_first10": 0.6409,
+  "t14_own": 0.6917,
+  "t15_first10": 0.58,
+  "t15_own": 0.7167,
+  "t18_first10": 0.4909,
+  "t18_own": 0.675,
+  "mean_first10": 0.571,
+  "mean_own": 0.694
+ },
+ "tangent_svm|stretch": {
+  "t14_first10": 0.6604,
+  "t14_own": 0.6917,
+  "t15_first10": 0.7715,
+  "t15_own": 0.7917,
+  "t18_first10": 0.6818,
+  "t18_own": 0.6667,
+  "mean_first10": 0.705,
+  "mean_own": 0.717
+ }
+}

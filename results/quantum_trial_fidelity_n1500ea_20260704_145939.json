@@ -1,0 +1,65 @@
+{
+  "timestamp": "20260704_145939",
+  "results": [
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 0,
+      "acc_classical": 0.6022,
+      "acc_pqk": 0.5689,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 23.9,
+      "acc_fidelity": 0.5356,
+      "fidelity_offdiag_mean": 0.012414477384494518
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 1,
+      "acc_classical": 0.6667,
+      "acc_pqk": 0.5644,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 32.5,
+      "acc_fidelity": 0.5222,
+      "fidelity_offdiag_mean": 0.01207875201766744
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 2,
+      "acc_classical": 0.6444,
+      "acc_pqk": 0.5022,
+      "pqk_gamma": 0.5,
+      "pqk_at_edge": false,
+      "seconds": 28.2,
+      "acc_fidelity": 0.5133,
+      "fidelity_offdiag_mean": 0.01278451838504901
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 3,
+      "acc_classical": 0.6333,
+      "acc_pqk": 0.52,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 29.1,
+      "acc_fidelity": 0.5133,
+      "fidelity_offdiag_mean": 0.012325422895799873
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 4,
+      "acc_classical": 0.6111,
+      "acc_pqk": 0.5844,
+      "pqk_gamma": 0.3,
+      "pqk_at_edge": false,
+      "seconds": 23.6,
+      "acc_fidelity": 0.5333,
+      "fidelity_offdiag_mean": 0.011309208956831482
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+items:
+  - id: water
+    label: WATER
+    spoken: "I would like water."
+  - id: food
+    label: FOOD
+    spoken: "I am hungry."
+  - id: bathroom
+    label: BATHROOM
+    spoken: "I need the bathroom."
+  - id: help
+    label: HELP
+    spoken: "I need help."
+  - id: pain
+    label: PAIN
+    spoken: "I am in pain."
+  - id: "yes"
+    label: "YES"
+    spoken: "Yes."
+  - id: "no"
+    label: "NO"
+    spoken: "No."
+  - id: stop
+    label: STOP
+    spoken: "Please stop."
+actions:
+  FEET: next
+  FISTS: select
+ready_s: 0.5
+imagery_s: 4.0
+cooldown_s: 1.5
+# Used only when a locked model has no coverage-curve threshold yet.
+default_abstain_threshold: 0.8

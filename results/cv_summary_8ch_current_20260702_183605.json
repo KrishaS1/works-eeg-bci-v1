@@ -1,0 +1,8 @@
+{
+  "montage": "8ch_current",
+  "num_channels": 8,
+  "mean_accuracy": 0.6511239210230373,
+  "std_accuracy": 0.002921778082960831,
+  "num_good_subjects": 108,
+  "timestamp": "20260702_183605"
+}

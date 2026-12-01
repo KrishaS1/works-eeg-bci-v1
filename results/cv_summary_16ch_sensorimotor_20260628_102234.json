@@ -1,0 +1,8 @@
+{
+  "montage": "16ch_sensorimotor",
+  "num_channels": 16,
+  "mean_accuracy": 0.6464942009149507,
+  "std_accuracy": 0.011666592947710993,
+  "num_good_subjects": 106,
+  "timestamp": "20260628_102234"
+}

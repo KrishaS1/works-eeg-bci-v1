@@ -1,0 +1,5 @@
+# Quantum-kernel experiments (notebooks 05-11 and scripts/quantum_kernel_test.py).
+-r requirements.txt
+qiskit>=2.4,<3
+qiskit-aer>=0.17
+qiskit-machine-learning>=0.9

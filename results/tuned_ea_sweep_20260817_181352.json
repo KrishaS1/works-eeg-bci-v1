@@ -1,0 +1,220 @@
+{
+  "timestamp": "20260817_181352",
+  "n_splits": 5,
+  "results": [
+    {
+      "use_ea": false,
+      "model": "CSP_LDA",
+      "raw_mean": 0.5697,
+      "raw_std": 0.0232,
+      "bal_mean": 0.5701,
+      "bal_std": 0.0232,
+      "folds_collapsed": 0,
+      "n_folds": 5,
+      "best_params_per_fold": [
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 4
+        }
+      ],
+      "seconds": 19.2
+    },
+    {
+      "use_ea": false,
+      "model": "Enhanced_CSP",
+      "raw_mean": 0.5697,
+      "raw_std": 0.023,
+      "bal_mean": 0.5702,
+      "bal_std": 0.023,
+      "folds_collapsed": 0,
+      "n_folds": 5,
+      "best_params_per_fold": [
+        {
+          "csp__n_components": 8
+        },
+        {
+          "csp__n_components": 8
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 8
+        },
+        {
+          "csp__n_components": 4
+        }
+      ],
+      "seconds": 19.4
+    },
+    {
+      "use_ea": false,
+      "model": "Riemannian_MDM",
+      "raw_mean": 0.5622,
+      "raw_std": 0.0155,
+      "bal_mean": 0.5626,
+      "bal_std": 0.0157,
+      "folds_collapsed": 0,
+      "n_folds": 5,
+      "best_params_per_fold": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "seconds": 5.8
+    },
+    {
+      "use_ea": false,
+      "model": "Tangent_SVM",
+      "raw_mean": 0.5643,
+      "raw_std": 0.0319,
+      "bal_mean": 0.5649,
+      "bal_std": 0.032,
+      "folds_collapsed": 0,
+      "n_folds": 5,
+      "best_params_per_fold": [
+        {
+          "svc__C": 10,
+          "svc__gamma": "auto"
+        },
+        {
+          "svc__C": 10,
+          "svc__gamma": 0.01
+        },
+        {
+          "svc__C": 1,
+          "svc__gamma": "scale"
+        },
+        {
+          "svc__C": 1,
+          "svc__gamma": "auto"
+        },
+        {
+          "svc__C": 10,
+          "svc__gamma": 0.01
+        }
+      ],
+      "seconds": 94.6
+    },
+    {
+      "use_ea": true,
+      "model": "CSP_LDA",
+      "raw_mean": 0.6357,
+      "raw_std": 0.0107,
+      "bal_mean": 0.6358,
+      "bal_std": 0.0106,
+      "folds_collapsed": 0,
+      "n_folds": 5,
+      "best_params_per_fold": [
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 4
+        }
+      ],
+      "seconds": 17.5
+    },
+    {
+      "use_ea": true,
+      "model": "Enhanced_CSP",
+      "raw_mean": 0.6351,
+      "raw_std": 0.0104,
+      "bal_mean": 0.6352,
+      "bal_std": 0.0103,
+      "folds_collapsed": 0,
+      "n_folds": 5,
+      "best_params_per_fold": [
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 8
+        },
+        {
+          "csp__n_components": 6
+        },
+        {
+          "csp__n_components": 4
+        }
+      ],
+      "seconds": 20.0
+    },
+    {
+      "use_ea": true,
+      "model": "Riemannian_MDM",
+      "raw_mean": 0.6374,
+      "raw_std": 0.0226,
+      "bal_mean": 0.6375,
+      "bal_std": 0.0224,
+      "folds_collapsed": 0,
+      "n_folds": 5,
+      "best_params_per_fold": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "seconds": 8.7
+    },
+    {
+      "use_ea": true,
+      "model": "Tangent_SVM",
+      "raw_mean": 0.6374,
+      "raw_std": 0.011,
+      "bal_mean": 0.6376,
+      "bal_std": 0.0107,
+      "folds_collapsed": 0,
+      "n_folds": 5,
+      "best_params_per_fold": [
+        {
+          "svc__C": 1,
+          "svc__gamma": "auto"
+        },
+        {
+          "svc__C": 0.1,
+          "svc__gamma": "scale"
+        },
+        {
+          "svc__C": 0.1,
+          "svc__gamma": "scale"
+        },
+        {
+          "svc__C": 1,
+          "svc__gamma": 0.01
+        },
+        {
+          "svc__C": 1,
+          "svc__gamma": 0.01
+        }
+      ],
+      "seconds": 92.7
+    }
+  ]
+}

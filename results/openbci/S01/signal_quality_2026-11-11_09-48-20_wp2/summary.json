@@ -1,0 +1,172 @@
+[
+  {
+    "label": "2026-11-11_09-48-20",
+    "continuity": {
+      "samples": 202650,
+      "duration_s": 810.47,
+      "rate_from_timestamps_hz": 250.04,
+      "counter_gaps": 2,
+      "out_of_order_steps": 0,
+      "samples_missing_est": 34,
+      "samples_missing_vs_clock": -33,
+      "zero_rows": 1
+    },
+    "alpha": null,
+    "common_steps": [
+      {
+        "sample_index": 94302,
+        "time_s": 377.21,
+        "size_uv": 4225.502294375,
+        "elapsed_s": 377.21,
+        "timestamp": 1794408067.244332
+      },
+      {
+        "sample_index": 102486,
+        "time_s": 409.94,
+        "size_uv": 80662.472476,
+        "elapsed_s": 409.94,
+        "timestamp": 1794408099.970077
+      },
+      {
+        "sample_index": 109616,
+        "time_s": 438.46,
+        "size_uv": 4316.881813750001,
+        "elapsed_s": 438.45,
+        "timestamp": 1794408128.479866
+      },
+      {
+        "sample_index": 154814,
+        "time_s": 619.26,
+        "size_uv": -2650.74366625,
+        "elapsed_s": 619.19,
+        "timestamp": 1794408309.227451
+      },
+      {
+        "sample_index": 155248,
+        "time_s": 620.99,
+        "size_uv": 2708.7660008749995,
+        "elapsed_s": 620.93,
+        "timestamp": 1794408310.96071
+      }
+    ],
+    "trial_windows": {
+      "n_trials": 80,
+      "rms_1_40_uv": {
+        "C3": 15.39750300688561,
+        "Cz": 13.452851943448437,
+        "C4": 12.21217524123335,
+        "P3": 9.436983825493096,
+        "Pz": 10.56070633041996,
+        "P4": 12.39080267219523,
+        "O1": 13.032588840987312,
+        "O2": 10.518606942230061
+      }
+    },
+    "channels": {
+      "C3": {
+        "median_offset_uv": 4325.576642,
+        "offset_drift_uv": 5310.271568,
+        "rail_fraction": 0.0,
+        "offset_over_rule": false,
+        "rms_hp1_uv": 794.2476778940626,
+        "rms_1_40_uv": 794.6113443554852,
+        "rms_1_40_notched_uv": 794.6110957372128,
+        "line_60hz_uv2": 158.40258997759193,
+        "line_60hz_uv": 12.585809071235426,
+        "band_8_30_uv2": 59627.34679769174,
+        "line_to_eeg_ratio": 0.002656542651730463
+      },
+      "Cz": {
+        "median_offset_uv": 8642.145531,
+        "offset_drift_uv": 4629.012749,
+        "rail_fraction": 0.0,
+        "offset_over_rule": false,
+        "rms_hp1_uv": 794.1181927008497,
+        "rms_1_40_uv": 794.4846088044412,
+        "rms_1_40_notched_uv": 794.4843604138555,
+        "line_60hz_uv2": 153.20962021175927,
+        "line_60hz_uv": 12.377787371406866,
+        "band_8_30_uv2": 59595.60382740302,
+        "line_to_eeg_ratio": 0.0025708208386557366
+      },
+      "C4": {
+        "median_offset_uv": 9147.741991,
+        "offset_drift_uv": 905.066836,
+        "rail_fraction": 0.0,
+        "offset_over_rule": false,
+        "rms_hp1_uv": 793.537031151543,
+        "rms_1_40_uv": 793.8992426851928,
+        "rms_1_40_notched_uv": 793.8989940650691,
+        "line_60hz_uv2": 151.4600783385244,
+        "line_60hz_uv": 12.306911811601008,
+        "band_8_30_uv2": 59524.98183865042,
+        "line_to_eeg_ratio": 0.0025444792028509145
+      },
+      "P3": {
+        "median_offset_uv": 8190.305017,
+        "offset_drift_uv": 4417.3417295,
+        "rail_fraction": 0.0,
+        "offset_over_rule": false,
+        "rms_hp1_uv": 793.3497131639559,
+        "rms_1_40_uv": 793.7083121281935,
+        "rms_1_40_notched_uv": 793.708063350375,
+        "line_60hz_uv2": 165.68394915101865,
+        "line_60hz_uv": 12.871827731562393,
+        "band_8_30_uv2": 59473.810928550534,
+        "line_to_eeg_ratio": 0.0027858303775096026
+      },
+      "Pz": {
+        "median_offset_uv": 9023.980382,
+        "offset_drift_uv": 5087.8493585,
+        "rail_fraction": 0.0,
+        "offset_over_rule": false,
+        "rms_hp1_uv": 794.2671240415373,
+        "rms_1_40_uv": 794.6319180529125,
+        "rms_1_40_notched_uv": 794.6316698319351,
+        "line_60hz_uv2": 151.27866104925266,
+        "line_60hz_uv": 12.299539058405916,
+        "band_8_30_uv2": 59628.8768598317,
+        "line_to_eeg_ratio": 0.002537003361724557
+      },
+      "P4": {
+        "median_offset_uv": 8261.696489,
+        "offset_drift_uv": 5523.3283965,
+        "rail_fraction": 0.0,
+        "offset_over_rule": false,
+        "rms_hp1_uv": 794.425460617575,
+        "rms_1_40_uv": 794.7881122038632,
+        "rms_1_40_notched_uv": 794.7878635333406,
+        "line_60hz_uv2": 152.63103815964197,
+        "line_60hz_uv": 12.354393475992335,
+        "band_8_30_uv2": 59649.618245459875,
+        "line_to_eeg_ratio": 0.0025587932102358294
+      },
+      "O1": {
+        "median_offset_uv": 2768.397661,
+        "offset_drift_uv": 935.5769680000003,
+        "rail_fraction": 0.0,
+        "offset_over_rule": false,
+        "rms_hp1_uv": 793.9133195648822,
+        "rms_1_40_uv": 794.264630566857,
+        "rms_1_40_notched_uv": 794.2643819998012,
+        "line_60hz_uv2": 150.96327554648747,
+        "line_60hz_uv": 12.28671133975595,
+        "band_8_30_uv2": 59583.26780594709,
+        "line_to_eeg_ratio": 0.0025336521662113268
+      },
+      "O2": {
+        "median_offset_uv": 253.558189,
+        "offset_drift_uv": 3437.955342,
+        "rail_fraction": 0.0,
+        "offset_over_rule": false,
+        "rms_hp1_uv": 793.4741607076772,
+        "rms_1_40_uv": 793.8406890243168,
+        "rms_1_40_notched_uv": 793.8404414848493,
+        "line_60hz_uv2": 150.45606046667004,
+        "line_60hz_uv": 12.266053173970429,
+        "band_8_30_uv2": 59373.067810666784,
+        "line_to_eeg_ratio": 0.0025340792722123675
+      }
+    }
+  }
+]

@@ -1,0 +1,6 @@
+# Everything needed to open and run notebooks/.
+-r requirements-quantum.txt
+jupyter
+ipykernel
+seaborn>=0.13
+tqdm

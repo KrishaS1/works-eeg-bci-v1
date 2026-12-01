@@ -1,0 +1,20 @@
+# Recording app, subject-specific training and evaluation, demo, and tests.
+#   python -m pip install -r requirements.txt
+# See requirements-quantum.txt and requirements-notebooks.txt for the PhysioNet study.
+numpy>=2.4
+scipy>=1.17
+pandas>=3.0
+scikit-learn==1.9.0  # the saved S01 models were fitted with this version
+matplotlib>=3.11
+joblib>=1.5
+
+# EEG
+mne>=1.12
+pyriemann>=0.11
+
+# OpenBCI Cyton acquisition and the demo
+brainflow>=5.23
+pyserial>=3.5
+PyYAML>=6.0
+pyttsx3>=2.99
+sounddevice>=0.5

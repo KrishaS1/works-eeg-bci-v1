@@ -1,0 +1,26 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Data is downloaded, not committed. See data/README.md.
+data/*
+!data/README.md
+
+# Fitted models, kernel dumps, release packages
+models/
+*.pkl
+*.joblib
+*.npy
+*.pt
+*.ckpt
+*.safetensors
+dist/
+*.zip
+
+# Temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store

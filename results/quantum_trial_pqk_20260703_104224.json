@@ -1,0 +1,305 @@
+{
+  "timestamp": "20260703_104224",
+  "results": [
+    {
+      "use_ea": false,
+      "n": 300,
+      "seed": 0,
+      "acc_classical": 0.5333,
+      "acc_pqk": 0.5444,
+      "pqk_gamma": 3.0,
+      "pqk_at_edge": false,
+      "seconds": 1.1
+    },
+    {
+      "use_ea": false,
+      "n": 300,
+      "seed": 1,
+      "acc_classical": 0.5222,
+      "acc_pqk": 0.5,
+      "pqk_gamma": 0.1,
+      "pqk_at_edge": false,
+      "seconds": 1.2
+    },
+    {
+      "use_ea": false,
+      "n": 300,
+      "seed": 2,
+      "acc_classical": 0.4556,
+      "acc_pqk": 0.4556,
+      "pqk_gamma": 1.0,
+      "pqk_at_edge": false,
+      "seconds": 1.1
+    },
+    {
+      "use_ea": false,
+      "n": 300,
+      "seed": 3,
+      "acc_classical": 0.5,
+      "acc_pqk": 0.4444,
+      "pqk_gamma": 0.3,
+      "pqk_at_edge": false,
+      "seconds": 1.0
+    },
+    {
+      "use_ea": false,
+      "n": 300,
+      "seed": 4,
+      "acc_classical": 0.5556,
+      "acc_pqk": 0.5111,
+      "pqk_gamma": 2.0,
+      "pqk_at_edge": false,
+      "seconds": 1.0
+    },
+    {
+      "use_ea": false,
+      "n": 500,
+      "seed": 0,
+      "acc_classical": 0.4867,
+      "acc_pqk": 0.4067,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": false,
+      "n": 500,
+      "seed": 1,
+      "acc_classical": 0.5,
+      "acc_pqk": 0.4733,
+      "pqk_gamma": 1.0,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": false,
+      "n": 500,
+      "seed": 2,
+      "acc_classical": 0.4867,
+      "acc_pqk": 0.4533,
+      "pqk_gamma": 0.5,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": false,
+      "n": 500,
+      "seed": 3,
+      "acc_classical": 0.5467,
+      "acc_pqk": 0.56,
+      "pqk_gamma": 0.3,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": false,
+      "n": 500,
+      "seed": 4,
+      "acc_classical": 0.5667,
+      "acc_pqk": 0.5467,
+      "pqk_gamma": 0.3,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": false,
+      "n": 1500,
+      "seed": 0,
+      "acc_classical": 0.5578,
+      "acc_pqk": 0.5133,
+      "pqk_gamma": 1.0,
+      "pqk_at_edge": false,
+      "seconds": 10.4
+    },
+    {
+      "use_ea": false,
+      "n": 1500,
+      "seed": 1,
+      "acc_classical": 0.5422,
+      "acc_pqk": 0.4933,
+      "pqk_gamma": 3.0,
+      "pqk_at_edge": false,
+      "seconds": 10.5
+    },
+    {
+      "use_ea": false,
+      "n": 1500,
+      "seed": 2,
+      "acc_classical": 0.58,
+      "acc_pqk": 0.5489,
+      "pqk_gamma": 2.0,
+      "pqk_at_edge": false,
+      "seconds": 10.0
+    },
+    {
+      "use_ea": false,
+      "n": 1500,
+      "seed": 3,
+      "acc_classical": 0.6044,
+      "acc_pqk": 0.5222,
+      "pqk_gamma": 5.0,
+      "pqk_at_edge": false,
+      "seconds": 10.4
+    },
+    {
+      "use_ea": false,
+      "n": 1500,
+      "seed": 4,
+      "acc_classical": 0.54,
+      "acc_pqk": 0.5022,
+      "pqk_gamma": 2.0,
+      "pqk_at_edge": false,
+      "seconds": 10.2
+    },
+    {
+      "use_ea": true,
+      "n": 300,
+      "seed": 0,
+      "acc_classical": 0.5222,
+      "acc_pqk": 0.5667,
+      "pqk_gamma": 2.0,
+      "pqk_at_edge": false,
+      "seconds": 1.1
+    },
+    {
+      "use_ea": true,
+      "n": 300,
+      "seed": 1,
+      "acc_classical": 0.6667,
+      "acc_pqk": 0.5,
+      "pqk_gamma": 2.0,
+      "pqk_at_edge": false,
+      "seconds": 1.1
+    },
+    {
+      "use_ea": true,
+      "n": 300,
+      "seed": 2,
+      "acc_classical": 0.5556,
+      "acc_pqk": 0.6111,
+      "pqk_gamma": 0.5,
+      "pqk_at_edge": false,
+      "seconds": 1.1
+    },
+    {
+      "use_ea": true,
+      "n": 300,
+      "seed": 3,
+      "acc_classical": 0.8556,
+      "acc_pqk": 0.6444,
+      "pqk_gamma": 1.0,
+      "pqk_at_edge": false,
+      "seconds": 1.1
+    },
+    {
+      "use_ea": true,
+      "n": 300,
+      "seed": 4,
+      "acc_classical": 0.6333,
+      "acc_pqk": 0.4667,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 1.1
+    },
+    {
+      "use_ea": true,
+      "n": 500,
+      "seed": 0,
+      "acc_classical": 0.5733,
+      "acc_pqk": 0.4667,
+      "pqk_gamma": 2.0,
+      "pqk_at_edge": false,
+      "seconds": 1.9
+    },
+    {
+      "use_ea": true,
+      "n": 500,
+      "seed": 1,
+      "acc_classical": 0.6133,
+      "acc_pqk": 0.5467,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": true,
+      "n": 500,
+      "seed": 2,
+      "acc_classical": 0.5533,
+      "acc_pqk": 0.4933,
+      "pqk_gamma": 16.0,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": true,
+      "n": 500,
+      "seed": 3,
+      "acc_classical": 0.6533,
+      "acc_pqk": 0.5067,
+      "pqk_gamma": 0.217,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": true,
+      "n": 500,
+      "seed": 4,
+      "acc_classical": 0.64,
+      "acc_pqk": 0.5733,
+      "pqk_gamma": 1.0,
+      "pqk_at_edge": false,
+      "seconds": 1.8
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 0,
+      "acc_classical": 0.6022,
+      "acc_pqk": 0.5689,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 9.7
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 1,
+      "acc_classical": 0.6667,
+      "acc_pqk": 0.5644,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 9.6
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 2,
+      "acc_classical": 0.6444,
+      "acc_pqk": 0.5022,
+      "pqk_gamma": 0.5,
+      "pqk_at_edge": false,
+      "seconds": 10.0
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 3,
+      "acc_classical": 0.6333,
+      "acc_pqk": 0.52,
+      "pqk_gamma": 0.05,
+      "pqk_at_edge": false,
+      "seconds": 9.7
+    },
+    {
+      "use_ea": true,
+      "n": 1500,
+      "seed": 4,
+      "acc_classical": 0.6111,
+      "acc_pqk": 0.5844,
+      "pqk_gamma": 0.3,
+      "pqk_at_edge": false,
+      "seconds": 9.7
+    }
+  ]
+}

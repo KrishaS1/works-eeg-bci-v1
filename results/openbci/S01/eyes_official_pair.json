@@ -1,0 +1,138 @@
+{
+  "participant_id": "S01",
+  "task": "eyes",
+  "label": "official_pair",
+  "train_session": "2026-11-06_16-57-46",
+  "heldout_session": "2026-11-07_09-06-39",
+  "same_day_holdout": null,
+  "protocols_matched": true,
+  "warnings": [
+    "The lock was created after this held-out session was recorded, so this score is not a clean headline. Record a new later-day held-out session to test this lock."
+  ],
+  "additional": [
+    "2026-11-07_09-50-41",
+    "2026-11-11_09-48-20",
+    "2026-11-11_10-02-58"
+  ],
+  "locked_model": "csp_lda",
+  "headline_balanced_accuracy": 0.975,
+  "headline_control_balanced_accuracy": 0.9875,
+  "headline_balanced_accuracy_ea": 0.975,
+  "headline_control_balanced_accuracy_ea": 0.9875,
+  "models": {
+    "csp_lda": {
+      "primary": 0.975,
+      "n_correct_primary": 78,
+      "primary_train_alignment": 0.925,
+      "control": 0.9875,
+      "primary_calib": 0.9705882352941176,
+      "n_correct_calib": 68,
+      "n_scored_calib": 70,
+      "primary_ea": 0.975,
+      "control_ea": 0.9875,
+      "primary_ea_calib": 0.9705882352941176
+    },
+    "tangent_svm": {
+      "primary": 0.9875,
+      "n_correct_primary": 79,
+      "primary_train_alignment": 0.8875,
+      "control": 0.9875,
+      "primary_calib": 0.9852941176470589,
+      "n_correct_calib": 69,
+      "n_scored_calib": 70,
+      "primary_ea": 0.9875,
+      "control_ea": 0.9624999999999999,
+      "primary_ea_calib": 0.9852941176470589
+    },
+    "mdm": {
+      "primary": 0.9875,
+      "n_correct_primary": 79,
+      "primary_train_alignment": 0.9,
+      "control": 0.9875,
+      "primary_calib": 0.9558823529411764,
+      "n_correct_calib": 67,
+      "n_scored_calib": 70,
+      "primary_ea": 0.9875,
+      "control_ea": 0.9875,
+      "primary_ea_calib": 0.9558823529411764
+    },
+    "eyes_alpha": {
+      "primary": 0.925,
+      "n_correct_primary": 74,
+      "primary_train_alignment": 0.9125,
+      "primary_calib": 0.9272875816993464,
+      "n_correct_calib": 65,
+      "n_scored_calib": 70,
+      "primary_ea": 0.925,
+      "primary_ea_calib": 0.9272875816993464
+    }
+  },
+  "alignment_note": "The lock was trained on the Euclidean-aligned training session and chosen by that session's own cross-validation. The headline applies the saved models to the held-out session aligned on its own trials (notebook 11 D1, labels unused), as the demo does after a same-day realign. primary_train_alignment keeps the training session's alignment instead. The _ea fields refit on the train session and are secondary.",
+  "artifact_trials": 0,
+  "trials_scored": 80,
+  "trials_removed": 0,
+  "note": "This subject-specific score is not the PhysioNet cross-subject number.",
+  "realigned_on_heldout": true,
+  "lock_created_after_heldout": true,
+  "calibration_trials": 10,
+  "heldout_days": [
+    {
+      "session": "2026-11-07_09-06-39",
+      "date": "2026-11-07",
+      "locked_model": "csp_lda",
+      "lock_created": "2026-11-07T09:19:27",
+      "clean": false,
+      "lock_created_after_heldout": true,
+      "protocols_matched": true,
+      "n_trials": 80,
+      "artifact_trials": 0,
+      "balanced_accuracy": 0.975,
+      "n_correct": 78,
+      "realigned_on_heldout": true,
+      "balanced_accuracy_train_alignment": 0.925,
+      "calibration_trials": 10,
+      "balanced_accuracy_calibration_block": 0.9705882352941176,
+      "n_correct_calibration_block": 68,
+      "n_scored_calibration_block": 70,
+      "control_balanced_accuracy": 0.9875
+    },
+    {
+      "session": "2026-11-11_10-02-58",
+      "date": "2026-11-11",
+      "locked_model": "csp_lda",
+      "lock_created": "2026-11-07T09:19:27",
+      "clean": true,
+      "lock_created_after_heldout": false,
+      "protocols_matched": true,
+      "n_trials": 80,
+      "artifact_trials": 0,
+      "balanced_accuracy": 0.9375,
+      "n_correct": 75,
+      "realigned_on_heldout": true,
+      "balanced_accuracy_train_alignment": 0.925,
+      "calibration_trials": 10,
+      "balanced_accuracy_calibration_block": 0.9,
+      "n_correct_calibration_block": 63,
+      "n_scored_calibration_block": 70,
+      "control_balanced_accuracy": 0.9375
+    }
+  ],
+  "heldout_days_summary": {
+    "eyes_alpha @ 2026-11-06T17:13:57": {
+      "days": 1,
+      "clean_days": 1,
+      "clean_correct": 69,
+      "clean_trials": 80,
+      "clean_mean_balanced_accuracy": 0.8625,
+      "clean_pooled_accuracy": 0.8625
+    },
+    "csp_lda @ 2026-11-07T09:19:27": {
+      "days": 2,
+      "clean_days": 1,
+      "clean_correct": 75,
+      "clean_trials": 80,
+      "clean_mean_balanced_accuracy": 0.9375,
+      "clean_pooled_accuracy": 0.9375
+    }
+  }
+}

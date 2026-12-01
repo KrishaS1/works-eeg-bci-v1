@@ -1,0 +1,95 @@
+{
+  "participant_id": "S01",
+  "task": "imagery",
+  "label": "official_pair",
+  "train_session": "2026-11-07_09-50-41",
+  "heldout_session": "2026-11-11_09-48-20",
+  "same_day_holdout": null,
+  "protocols_matched": true,
+  "warnings": [],
+  "additional": [
+    "2026-11-06_16-57-46",
+    "2026-11-07_09-06-39",
+    "2026-11-11_10-02-58"
+  ],
+  "locked_model": "tangent_svm",
+  "headline_balanced_accuracy": 0.6499999999999999,
+  "headline_control_balanced_accuracy": 0.6625,
+  "headline_balanced_accuracy_ea": 0.5375,
+  "headline_control_balanced_accuracy_ea": 0.5125,
+  "models": {
+    "csp_lda": {
+      "primary": 0.525,
+      "n_correct_primary": 42,
+      "control": 0.5625,
+      "primary_calib": 0.6428571428571429,
+      "n_correct_calib": 45,
+      "n_scored_calib": 70,
+      "primary_ea": 0.6125,
+      "control_ea": 0.6625000000000001,
+      "primary_ea_calib": 0.6428571428571429
+    },
+    "tangent_svm": {
+      "primary": 0.6499999999999999,
+      "n_correct_primary": 52,
+      "control": 0.6625,
+      "primary_calib": 0.6571428571428571,
+      "n_correct_calib": 46,
+      "n_scored_calib": 70,
+      "primary_ea": 0.5375,
+      "control_ea": 0.5125,
+      "primary_ea_calib": 0.4857142857142857
+    },
+    "mdm": {
+      "primary": 0.5625,
+      "n_correct_primary": 45,
+      "control": 0.5625,
+      "primary_calib": 0.5857142857142857,
+      "n_correct_calib": 41,
+      "n_scored_calib": 70,
+      "primary_ea": 0.6375,
+      "control_ea": 0.6375,
+      "primary_ea_calib": 0.5857142857142857
+    }
+  },
+  "alignment_note": "Euclidean alignment follows notebook 11 section D1: unsupervised, covariance X X^T / n_times, relative ridge 1e-6. The train session and the held-out session are aligned separately, without class labels. The locked model is the tuned tangent-space SVM. Its saved reference, fit on the training session only, is applied to a new session.",
+  "artifact_trials": 0,
+  "trials_scored": 80,
+  "trials_removed": 0,
+  "note": "This subject-specific score is not the PhysioNet cross-subject number.",
+  "realigned_on_heldout": false,
+  "lock_created_after_heldout": false,
+  "calibration_trials": 10,
+  "heldout_days": [
+    {
+      "session": "2026-11-11_09-48-20",
+      "date": "2026-11-11",
+      "locked_model": "tangent_svm",
+      "lock_created": "2026-11-07T10:00:23",
+      "clean": true,
+      "lock_created_after_heldout": false,
+      "protocols_matched": true,
+      "n_trials": 80,
+      "artifact_trials": 0,
+      "balanced_accuracy": 0.6499999999999999,
+      "n_correct": 52,
+      "realigned_on_heldout": false,
+      "balanced_accuracy_train_alignment": null,
+      "calibration_trials": 10,
+      "balanced_accuracy_calibration_block": 0.6571428571428571,
+      "n_correct_calibration_block": 46,
+      "n_scored_calibration_block": 70,
+      "control_balanced_accuracy": 0.6625
+    }
+  ],
+  "heldout_days_summary": {
+    "tangent_svm @ 2026-11-07T10:00:23": {
+      "days": 1,
+      "clean_days": 1,
+      "clean_correct": 52,
+      "clean_trials": 80,
+      "clean_mean_balanced_accuracy": 0.6499999999999999,
+      "clean_pooled_accuracy": 0.65
+    }
+  }
+}

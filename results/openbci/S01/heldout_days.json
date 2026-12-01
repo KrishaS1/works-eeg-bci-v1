@@ -1,0 +1,38 @@
+{
+  "participant_id": "S01",
+  "task": "imagery",
+  "note": "One entry per later-day held-out session per lock. Only entries with clean true (lock made before the session was recorded) are headline numbers. balanced_accuracy for a realign lock aligns the day on all of its own trials; balanced_accuracy_calibration_block aligns on the first calibration_trials only and scores the rest.",
+  "entries": [
+    {
+      "session": "2026-11-11_09-48-20",
+      "date": "2026-11-11",
+      "locked_model": "tangent_svm",
+      "lock_created": "2026-11-07T10:00:23",
+      "clean": true,
+      "lock_created_after_heldout": false,
+      "protocols_matched": true,
+      "n_trials": 80,
+      "artifact_trials": 0,
+      "balanced_accuracy": 0.6499999999999999,
+      "n_correct": 52,
+      "realigned_on_heldout": false,
+      "balanced_accuracy_train_alignment": null,
+      "calibration_trials": 10,
+      "balanced_accuracy_calibration_block": 0.6571428571428571,
+      "n_correct_calibration_block": 46,
+      "n_scored_calibration_block": 70,
+      "control_balanced_accuracy": 0.6625,
+      "note": "The participant made slight real movements on purpose in this session (a debug step), so this is not a pure imagery score."
+    }
+  ],
+  "summary": {
+    "tangent_svm @ 2026-11-07T10:00:23": {
+      "days": 1,
+      "clean_days": 1,
+      "clean_correct": 52,
+      "clean_trials": 80,
+      "clean_mean_balanced_accuracy": 0.6499999999999999,
+      "clean_pooled_accuracy": 0.65
+    }
+  }
+}

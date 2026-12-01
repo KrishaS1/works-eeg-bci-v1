@@ -1,0 +1,149 @@
+# Only copy of the Cyton montage and marker codes.
+# BrainFlow's built-in Cyton names (Fp1, Fp2, C3, C4, P7, P8, O1, O2) are the
+# Ultracortex defaults and are not used. Keys are EEG-row order from
+# BoardShim.get_eeg_channels(), which is pin order CH1..CH8.
+board: CYTON_BOARD
+expected_sampling_rate_hz: 250
+channels:
+  1: C3
+  2: Cz
+  3: C4
+  4: P3
+  5: Pz
+  6: P4
+  7: O1
+  8: O2
+marker_codes:
+  fists: 1
+  feet: 2
+  baseline_start: 10
+  experiment_end: 20
+  eyes_open_1: 31
+  eyes_closed: 32
+  eyes_open_2: 33
+# Cue sets change only the words on the cue screen. The two slots keep their
+# markers (FISTS slot = 1, FEET slot = 2) and their model codes, so a check
+# session is recorded and scored by the same code as a training session.
+# Only a set with trainable: true can be recorded as train or heldout_test.
+# The collector shows each set's label in a drop-down. Add or edit sets here.
+default_cue_set: fists_feet_imagery
+cue_sets:
+  fists_feet_imagery:
+    label: "Fists vs feet, imagined (training task)"
+    executed_movement: false
+    trainable: true
+    task: imagery
+    FISTS:
+      display: "FISTS"
+      instruction: "Imagine repeatedly squeezing/opening both fists. Do not physically move."
+      sound: cue
+      end_sound: stop
+    FEET:
+      display: "FEET"
+      instruction: "Imagine repeatedly moving/squeezing both feet. Do not physically move."
+      sound: cue
+      end_sound: stop
+  left_right_hand_movement:
+    label: "Right vs left hand, real movement (C3/C4 placement check)"
+    executed_movement: true
+    trainable: false
+    FISTS:
+      display: "RIGHT HAND"
+      instruction: "Squeeze and relax your RIGHT hand, about once a second. Keep the left hand and jaw relaxed."
+      sound: cue
+      end_sound: stop
+    FEET:
+      display: "LEFT HAND"
+      instruction: "Squeeze and relax your LEFT hand, about once a second. Keep the right hand and jaw relaxed."
+      sound: cue
+      end_sound: stop
+  fists_feet_movement:
+    label: "Fists vs feet, real movement (signal check)"
+    executed_movement: true
+    trainable: false
+    FISTS:
+      display: "FISTS"
+      instruction: "Squeeze and relax both fists, about once a second. Keep your jaw relaxed."
+      sound: cue
+      end_sound: stop
+    FEET:
+      display: "FEET"
+      instruction: "Press and relax both feet, about once a second. Keep your jaw relaxed."
+      sound: cue
+      end_sound: stop
+
+  # Screening pairs for WP5 Day 1 (docs/imagery_improvement_plan.md, WP3). Imagined.
+  # The two not chosen at Gate 2 stay pilot only: trainable is false, so the
+  # collector refuses them as train or heldout_test. The
+  # first-named class sits in the FISTS slot (marker 1, code 0), the second in the
+  # FEET slot (marker 2, code 1). Both slots share the cue/stop tones, so the
+  # sound carries no label.
+  right_hand_feet_imagery:
+    label: "Right hand vs feet, imagined (screening, pilot only)"
+    executed_movement: false
+    trainable: false
+    task: imagery
+    FISTS:
+      display: "RIGHT HAND"
+      instruction: "Imagine squeezing and opening your RIGHT hand, about once a second. Do not physically move."
+      sound: cue
+      end_sound: stop
+    FEET:
+      display: "FEET"
+      instruction: "Imagine pressing and relaxing both feet, about once a second. Do not physically move."
+      sound: cue
+      end_sound: stop
+  left_right_hand_imagery:
+    label: "Right vs left hand, imagined (screening, pilot only)"
+    executed_movement: false
+    trainable: false
+    task: imagery
+    FISTS:
+      display: "RIGHT HAND"
+      instruction: "Imagine squeezing and opening your RIGHT hand, about once a second. Do not physically move."
+      sound: cue
+      end_sound: stop
+    FEET:
+      display: "LEFT HAND"
+      instruction: "Imagine squeezing and opening your LEFT hand, about once a second. Do not physically move."
+      sound: cue
+      end_sound: stop
+  # Chosen at Gate 2 (2026-11-14). Its own task and lock folder
+  # (models/subject_specific/<ID>/hand_arithmetic/), so the fists/feet lock and
+  # ledger are untouched. Train and held-out roles are allowed. The Day 1
+  # screening session was saved as task imagery, trainable false, and stays a pilot.
+  hand_arithmetic:
+    label: "Right hand imagined vs silent subtraction (hand_arithmetic task)"
+    executed_movement: false
+    trainable: true
+    task: hand_arithmetic
+    FISTS:
+      display: "RIGHT HAND"
+      instruction: "Imagine squeezing and opening your RIGHT hand, about once a second. Do not physically move."
+      sound: cue
+      end_sound: stop
+    FEET:
+      display: "SUBTRACT"
+      instruction: "Silently count down by 7s from a number you choose. Keep your lips and jaw still."
+      sound: cue
+      end_sound: stop
+
+  # Shuffled eyes closed / eyes open trials for the eyes task, a fail-safe
+  # alpha switch with its own lock. Train and held-out roles are allowed. Tones name
+  # entries under sounds in experiment.yaml: sound plays at cue onset,
+  # end_sound when the cue ends. Both slots end on the same tone.
+  eyes_closed_open:
+    label: "Eyes closed vs open, shuffled with tones (eyes task)"
+    executed_movement: true
+    trainable: true
+    task: eyes
+    FISTS:
+      display: "EYES CLOSED"
+      instruction: "Close your eyes at the low tone. Open them at the two high tones."
+      sound: close
+      end_sound: open
+    FEET:
+      display: "EYES OPEN"
+      instruction: "Keep your eyes open and read this line until the two high tones."
+      sound: look
+      end_sound: open

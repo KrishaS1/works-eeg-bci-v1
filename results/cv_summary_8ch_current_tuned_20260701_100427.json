@@ -1,0 +1,54 @@
+{
+  "montage": "8ch_current",
+  "num_channels": 8,
+  "mean_accuracy": 0.6525755434149382,
+  "std_accuracy": 0.0005180623117062268,
+  "num_good_subjects": 108,
+  "per_fold_scores": [
+    0.6520787746170679,
+    0.6525547445255474,
+    0.6534932956951306,
+    0.6520818630910374,
+    0.6526690391459075
+  ],
+  "per_fold_best_params": [
+    {
+      "C": 0.1,
+      "gamma": "scale"
+    },
+    {
+      "C": 0.1,
+      "gamma": "scale"
+    },
+    {
+      "C": 1,
+      "gamma": "scale"
+    },
+    {
+      "C": 1,
+      "gamma": "scale"
+    },
+    {
+      "C": 1,
+      "gamma": 0.1
+    }
+  ],
+  "param_grid": {
+    "C": [
+      0.1,
+      1,
+      10,
+      100,
+      300,
+      1000
+    ],
+    "gamma": [
+      "scale",
+      "auto",
+      0.01,
+      0.1
+    ]
+  },
+  "timestamp": "20260701_100427",
+  "tuned": true
+}

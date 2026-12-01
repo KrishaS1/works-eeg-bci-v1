@@ -1,0 +1,11 @@
+# Offline only. No checkpoint is downloaded by this project.
+# Question this track is allowed to answer: can a pretrained EEG representation
+# reduce the number of personal motor-imagery trials needed on this
+# eight-channel montage (C3, Cz, C4, P3, Pz, P4, O1, O2)?
+checkpoint_dir: models/foundation
+# Channel names the checkpoint was trained with, in that model's order.
+# Empty means "not configured" and the adapter will not score anything.
+model_channels: []
+# error: refuse if the recording montage is not exactly model_channels.
+# Zero-fill and renaming are not implemented.
+missing_policy: error

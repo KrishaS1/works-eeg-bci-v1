@@ -1,0 +1,2432 @@
+{
+  "part_a": {
+    "self_check": {
+      "expected": 0.65,
+      "saved_lock": {
+        "ba": 0.65,
+        "se": 0.0496,
+        "n": 80,
+        "correct": 52,
+        "recall_0": 0.825,
+        "recall_1": 0.475
+      },
+      "saved_lock_model": "tangent_svm",
+      "saved_lock_created": "2026-11-07T10:00:23",
+      "saved_lock_svm_params": {
+        "C": 1000.0,
+        "gamma": "auto"
+      },
+      "refit_from_11_07": {
+        "ba": 0.65,
+        "se": 0.0496,
+        "n": 80,
+        "correct": 52,
+        "recall_0": 0.825,
+        "recall_1": 0.475
+      },
+      "refit_svm_params": {
+        "C": 1000.0,
+        "gamma": "auto"
+      },
+      "refit_alignment_equals_saved": true,
+      "passed": true
+    },
+    "sessions": {
+      "2026-11-07_09-50-41": {
+        "note": "fists/feet imagery, the lock's train day",
+        "trials": 80,
+        "blocks": 4,
+        "artifact_trials": 1,
+        "cue_labels": {
+          "FISTS": "FISTS",
+          "FEET": "FEET"
+        }
+      },
+      "2026-11-11_09-48-20": {
+        "note": "fists/feet imagery with slight real movement on purpose (debug step)",
+        "trials": 80,
+        "blocks": 4,
+        "artifact_trials": 0,
+        "cue_labels": {
+          "FISTS": "FISTS",
+          "FEET": "FEET"
+        }
+      },
+      "2026-11-01_15-44-14": {
+        "note": "fists/feet real movement (archived pilot), diagnosis only",
+        "trials": 80,
+        "blocks": 4,
+        "artifact_trials": 0,
+        "cue_labels": {
+          "FISTS": "FISTS",
+          "FEET": "FEET"
+        }
+      },
+      "2026-11-01_18-21-07": {
+        "note": "right/left hand real movement, 10+10 (archived pilot), diagnosis only",
+        "trials": 20,
+        "blocks": 1,
+        "artifact_trials": 0,
+        "cue_labels": {
+          "FISTS": "RIGHT HAND",
+          "FEET": "LEFT HAND"
+        }
+      },
+      "2026-11-01_18-43-50": {
+        "note": "right/left hand real movement, 10+10 (archived pilot), diagnosis only",
+        "trials": 20,
+        "blocks": 1,
+        "artifact_trials": 0,
+        "cue_labels": {
+          "FISTS": "RIGHT HAND",
+          "FEET": "LEFT HAND"
+        }
+      }
+    },
+    "physionet_pools": {
+      "fists_feet": {
+        "subjects": 109,
+        "trials": 4897,
+        "skipped": []
+      },
+      "left_right": {
+        "subjects": 109,
+        "trials": 4898,
+        "skipped": []
+      }
+    },
+    "candidates": {
+      "c1_baseline": {
+        "description": "Current lock: 8 ch, -0.5-4 s, 7-30 Hz, EA, Ledoit-Wolf, Riemannian tangent space, tuned RBF SVM (calibrated).",
+        "lobo_11_07": {
+          "ba": 0.6875,
+          "se": 0.0518,
+          "n": 80,
+          "correct": 55,
+          "recall_0": 0.7,
+          "recall_1": 0.675,
+          "per_block_accuracy": {
+            "1": 0.55,
+            "2": 0.65,
+            "3": 0.8,
+            "4": 0.75
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.675,
+          "se": 0.0512,
+          "n": 80,
+          "correct": 54,
+          "recall_0": 0.575,
+          "recall_1": 0.775,
+          "per_block_accuracy": {
+            "1": 0.75,
+            "2": 0.5,
+            "3": 0.7,
+            "4": 0.75
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.65,
+            "se": 0.0496,
+            "n": 80,
+            "correct": 52,
+            "recall_0": 0.825,
+            "recall_1": 0.475
+          },
+          "own_ref": {
+            "ba": 0.6125,
+            "se": 0.0543,
+            "n": 80,
+            "correct": 49,
+            "recall_0": 0.65,
+            "recall_1": 0.575
+          },
+          "calib10": {
+            "ba": 0.6571,
+            "se": 0.0515,
+            "n": 70,
+            "correct": 46,
+            "recall_0": 0.8571,
+            "recall_1": 0.4571
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.6625,
+            "se": 0.0496,
+            "n": 80,
+            "correct": 53,
+            "recall_0": 0.825,
+            "recall_1": 0.5
+          },
+          "own_ref": {
+            "ba": 0.5125,
+            "se": 0.0123,
+            "n": 80,
+            "correct": 41,
+            "recall_0": 0.025,
+            "recall_1": 1.0
+          },
+          "calib10": {
+            "ba": 0.6381,
+            "se": 0.054,
+            "n": 70,
+            "correct": 45,
+            "recall_0": 0.4706,
+            "recall_1": 0.8056
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.6125,
+          "se": 0.0523,
+          "n": 80,
+          "correct": 49,
+          "recall_0": 0.75,
+          "recall_1": 0.475,
+          "per_block_accuracy": {
+            "1": 0.65,
+            "2": 0.7,
+            "3": 0.6,
+            "4": 0.5
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.65,
+              "se": 0.1012,
+              "n": 20,
+              "correct": 13,
+              "recall_0": 0.8,
+              "recall_1": 0.5
+            },
+            "own_ref": {
+              "ba": 0.6,
+              "se": 0.1,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 0.8,
+              "recall_1": 0.4
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.7,
+              "se": 0.0775,
+              "n": 20,
+              "correct": 14,
+              "recall_0": 0.4,
+              "recall_1": 1.0
+            },
+            "own_ref": {
+              "ba": 0.6,
+              "se": 0.1,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 0.4,
+              "recall_1": 0.8
+            }
+          }
+        }
+      },
+      "c2_ts_lda": {
+        "description": "Same EA tangent features, shrinkage LDA (lsqr, Ledoit-Wolf shrinkage).",
+        "lobo_11_07": {
+          "ba": 0.6625,
+          "se": 0.0528,
+          "n": 80,
+          "correct": 53,
+          "recall_0": 0.675,
+          "recall_1": 0.65,
+          "per_block_accuracy": {
+            "1": 0.65,
+            "2": 0.7,
+            "3": 0.7,
+            "4": 0.6
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.625,
+          "se": 0.0541,
+          "n": 80,
+          "correct": 50,
+          "recall_0": 0.6,
+          "recall_1": 0.65,
+          "per_block_accuracy": {
+            "1": 0.6,
+            "2": 0.5,
+            "3": 0.7,
+            "4": 0.7
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.6,
+            "se": 0.0548,
+            "n": 80,
+            "correct": 48,
+            "recall_0": 0.6,
+            "recall_1": 0.6
+          },
+          "own_ref": {
+            "ba": 0.525,
+            "se": 0.0424,
+            "n": 80,
+            "correct": 42,
+            "recall_0": 0.2,
+            "recall_1": 0.85
+          },
+          "calib10": {
+            "ba": 0.5429,
+            "se": 0.0529,
+            "n": 70,
+            "correct": 38,
+            "recall_0": 0.3143,
+            "recall_1": 0.7714
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.6625,
+            "se": 0.0496,
+            "n": 80,
+            "correct": 53,
+            "recall_0": 0.825,
+            "recall_1": 0.5
+          },
+          "own_ref": {
+            "ba": 0.5,
+            "se": 0.0175,
+            "n": 80,
+            "correct": 40,
+            "recall_0": 0.025,
+            "recall_1": 0.975
+          },
+          "calib10": {
+            "ba": 0.5801,
+            "se": 0.0542,
+            "n": 70,
+            "correct": 41,
+            "recall_0": 0.3824,
+            "recall_1": 0.7778
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.575,
+          "se": 0.0527,
+          "n": 80,
+          "correct": 46,
+          "recall_0": 0.725,
+          "recall_1": 0.425,
+          "per_block_accuracy": {
+            "1": 0.55,
+            "2": 0.65,
+            "3": 0.6,
+            "4": 0.5
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.35,
+              "se": 0.0725,
+              "n": 20,
+              "correct": 7,
+              "recall_0": 0.0,
+              "recall_1": 0.7
+            },
+            "own_ref": {
+              "ba": 0.4,
+              "se": 0.1072,
+              "n": 20,
+              "correct": 8,
+              "recall_0": 0.5,
+              "recall_1": 0.3
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.6,
+              "se": 0.1,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 0.4,
+              "recall_1": 0.8
+            },
+            "own_ref": {
+              "ba": 0.7,
+              "se": 0.1,
+              "n": 20,
+              "correct": 14,
+              "recall_0": 0.6,
+              "recall_1": 0.8
+            }
+          }
+        }
+      },
+      "c3a_motor3": {
+        "description": "C3, Cz, C4 only; otherwise the baseline (EA, tangent space, tuned SVM).",
+        "lobo_11_07": {
+          "ba": 0.6875,
+          "se": 0.0503,
+          "n": 80,
+          "correct": 55,
+          "recall_0": 0.575,
+          "recall_1": 0.8,
+          "per_block_accuracy": {
+            "1": 0.7,
+            "2": 0.55,
+            "3": 0.75,
+            "4": 0.75
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.575,
+          "se": 0.0541,
+          "n": 80,
+          "correct": 46,
+          "recall_0": 0.675,
+          "recall_1": 0.475,
+          "per_block_accuracy": {
+            "1": 0.6,
+            "2": 0.65,
+            "3": 0.5,
+            "4": 0.55
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.4375,
+            "se": 0.0524,
+            "n": 80,
+            "correct": 35,
+            "recall_0": 0.275,
+            "recall_1": 0.6
+          },
+          "own_ref": {
+            "ba": 0.5,
+            "se": 0.0,
+            "n": 80,
+            "correct": 40,
+            "recall_0": 1.0,
+            "recall_1": 0.0
+          },
+          "calib10": {
+            "ba": 0.5,
+            "se": 0.0,
+            "n": 70,
+            "correct": 35,
+            "recall_0": 1.0,
+            "recall_1": 0.0
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.525,
+            "se": 0.0512,
+            "n": 80,
+            "correct": 42,
+            "recall_0": 0.725,
+            "recall_1": 0.325
+          },
+          "own_ref": {
+            "ba": 0.5,
+            "se": 0.0,
+            "n": 80,
+            "correct": 40,
+            "recall_0": 0.0,
+            "recall_1": 1.0
+          },
+          "calib10": {
+            "ba": 0.5637,
+            "se": 0.0499,
+            "n": 70,
+            "correct": 40,
+            "recall_0": 0.2941,
+            "recall_1": 0.8333
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.5375,
+          "se": 0.0517,
+          "n": 80,
+          "correct": 43,
+          "recall_0": 0.725,
+          "recall_1": 0.35,
+          "per_block_accuracy": {
+            "1": 0.5,
+            "2": 0.55,
+            "3": 0.55,
+            "4": 0.55
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.5,
+              "se": 0.0,
+              "n": 20,
+              "correct": 10,
+              "recall_0": 0.0,
+              "recall_1": 1.0
+            },
+            "own_ref": {
+              "ba": 0.5,
+              "se": 0.1095,
+              "n": 20,
+              "correct": 10,
+              "recall_0": 0.6,
+              "recall_1": 0.4
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.5,
+              "se": 0.0,
+              "n": 20,
+              "correct": 10,
+              "recall_0": 1.0,
+              "recall_1": 0.0
+            },
+            "own_ref": {
+              "ba": 0.4,
+              "se": 0.0866,
+              "n": 20,
+              "correct": 8,
+              "recall_0": 0.7,
+              "recall_1": 0.1
+            }
+          }
+        }
+      },
+      "c3b_motor_parietal": {
+        "description": "C3, Cz, C4, P3, Pz, P4 (O1/O2 dropped); otherwise the baseline.",
+        "lobo_11_07": {
+          "ba": 0.65,
+          "se": 0.0527,
+          "n": 80,
+          "correct": 52,
+          "recall_0": 0.725,
+          "recall_1": 0.575,
+          "per_block_accuracy": {
+            "1": 0.55,
+            "2": 0.55,
+            "3": 0.8,
+            "4": 0.7
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.65,
+          "se": 0.0506,
+          "n": 80,
+          "correct": 52,
+          "recall_0": 0.8,
+          "recall_1": 0.5,
+          "per_block_accuracy": {
+            "1": 0.8,
+            "2": 0.45,
+            "3": 0.6,
+            "4": 0.75
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.5125,
+            "se": 0.0436,
+            "n": 80,
+            "correct": 41,
+            "recall_0": 0.2,
+            "recall_1": 0.825
+          },
+          "own_ref": {
+            "ba": 0.5,
+            "se": 0.0,
+            "n": 80,
+            "correct": 40,
+            "recall_0": 1.0,
+            "recall_1": 0.0
+          },
+          "calib10": {
+            "ba": 0.5,
+            "se": 0.0,
+            "n": 70,
+            "correct": 35,
+            "recall_0": 1.0,
+            "recall_1": 0.0
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.575,
+            "se": 0.0517,
+            "n": 80,
+            "correct": 46,
+            "recall_0": 0.75,
+            "recall_1": 0.4
+          },
+          "own_ref": {
+            "ba": 0.5125,
+            "se": 0.0123,
+            "n": 80,
+            "correct": 41,
+            "recall_0": 0.025,
+            "recall_1": 1.0
+          },
+          "calib10": {
+            "ba": 0.5654,
+            "se": 0.0537,
+            "n": 70,
+            "correct": 40,
+            "recall_0": 0.3529,
+            "recall_1": 0.7778
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.5125,
+          "se": 0.0559,
+          "n": 80,
+          "correct": 41,
+          "recall_0": 0.5,
+          "recall_1": 0.525,
+          "per_block_accuracy": {
+            "1": 0.45,
+            "2": 0.45,
+            "3": 0.65,
+            "4": 0.5
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.85,
+              "se": 0.0791,
+              "n": 20,
+              "correct": 17,
+              "recall_0": 0.9,
+              "recall_1": 0.8
+            },
+            "own_ref": {
+              "ba": 0.8,
+              "se": 0.0866,
+              "n": 20,
+              "correct": 16,
+              "recall_0": 0.9,
+              "recall_1": 0.7
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.5,
+              "se": 0.0,
+              "n": 20,
+              "correct": 10,
+              "recall_0": 0.0,
+              "recall_1": 1.0
+            },
+            "own_ref": {
+              "ba": 0.7,
+              "se": 0.1,
+              "n": 20,
+              "correct": 14,
+              "recall_0": 0.6,
+              "recall_1": 0.8
+            }
+          }
+        }
+      },
+      "c4a_win_0p5_4": {
+        "description": "Window 0.5-4.0 s (baselined -0.5-0 first, EA on the crop); otherwise the baseline.",
+        "lobo_11_07": {
+          "ba": 0.775,
+          "se": 0.0464,
+          "n": 80,
+          "correct": 62,
+          "recall_0": 0.825,
+          "recall_1": 0.725,
+          "per_block_accuracy": {
+            "1": 0.65,
+            "2": 0.9,
+            "3": 0.8,
+            "4": 0.75
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.7625,
+          "se": 0.0476,
+          "n": 80,
+          "correct": 61,
+          "recall_0": 0.75,
+          "recall_1": 0.775,
+          "per_block_accuracy": {
+            "1": 0.85,
+            "2": 0.7,
+            "3": 0.7,
+            "4": 0.8
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.65,
+            "se": 0.0515,
+            "n": 80,
+            "correct": 52,
+            "recall_0": 0.525,
+            "recall_1": 0.775
+          },
+          "own_ref": {
+            "ba": 0.5375,
+            "se": 0.0313,
+            "n": 80,
+            "correct": 43,
+            "recall_0": 0.125,
+            "recall_1": 0.95
+          },
+          "calib10": {
+            "ba": 0.6,
+            "se": 0.0418,
+            "n": 70,
+            "correct": 42,
+            "recall_0": 0.2571,
+            "recall_1": 0.9429
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.6875,
+            "se": 0.0485,
+            "n": 80,
+            "correct": 55,
+            "recall_0": 0.85,
+            "recall_1": 0.525
+          },
+          "own_ref": {
+            "ba": 0.5,
+            "se": 0.0175,
+            "n": 80,
+            "correct": 40,
+            "recall_0": 0.025,
+            "recall_1": 0.975
+          },
+          "calib10": {
+            "ba": 0.6814,
+            "se": 0.0529,
+            "n": 70,
+            "correct": 48,
+            "recall_0": 0.5294,
+            "recall_1": 0.8333
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.6,
+          "se": 0.0536,
+          "n": 80,
+          "correct": 48,
+          "recall_0": 0.7,
+          "recall_1": 0.5,
+          "per_block_accuracy": {
+            "1": 0.55,
+            "2": 0.65,
+            "3": 0.65,
+            "4": 0.55
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.5,
+              "se": 0.0,
+              "n": 20,
+              "correct": 10,
+              "recall_0": 0.0,
+              "recall_1": 1.0
+            },
+            "own_ref": {
+              "ba": 0.6,
+              "se": 0.0866,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 0.9,
+              "recall_1": 0.3
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.55,
+              "se": 0.0791,
+              "n": 20,
+              "correct": 11,
+              "recall_0": 0.2,
+              "recall_1": 0.9
+            },
+            "own_ref": {
+              "ba": 0.6,
+              "se": 0.0866,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 0.3,
+              "recall_1": 0.9
+            }
+          }
+        }
+      },
+      "c4b_win_1_4": {
+        "description": "Window 1.0-4.0 s; otherwise the baseline.",
+        "lobo_11_07": {
+          "ba": 0.7875,
+          "se": 0.0452,
+          "n": 80,
+          "correct": 63,
+          "recall_0": 0.85,
+          "recall_1": 0.725,
+          "per_block_accuracy": {
+            "1": 0.7,
+            "2": 0.9,
+            "3": 0.9,
+            "4": 0.65
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.8125,
+          "se": 0.0436,
+          "n": 80,
+          "correct": 65,
+          "recall_0": 0.825,
+          "recall_1": 0.8,
+          "per_block_accuracy": {
+            "1": 0.9,
+            "2": 0.75,
+            "3": 0.7,
+            "4": 0.9
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.7,
+            "se": 0.0505,
+            "n": 80,
+            "correct": 56,
+            "recall_0": 0.775,
+            "recall_1": 0.625
+          },
+          "own_ref": {
+            "ba": 0.5,
+            "se": 0.0,
+            "n": 80,
+            "correct": 40,
+            "recall_0": 0.0,
+            "recall_1": 1.0
+          },
+          "calib10": {
+            "ba": 0.5,
+            "se": 0.0,
+            "n": 70,
+            "correct": 35,
+            "recall_0": 0.0,
+            "recall_1": 1.0
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.75,
+            "se": 0.0464,
+            "n": 80,
+            "correct": 60,
+            "recall_0": 0.875,
+            "recall_1": 0.625
+          },
+          "own_ref": {
+            "ba": 0.5,
+            "se": 0.0175,
+            "n": 80,
+            "correct": 40,
+            "recall_0": 0.025,
+            "recall_1": 0.975
+          },
+          "calib10": {
+            "ba": 0.71,
+            "se": 0.0514,
+            "n": 70,
+            "correct": 50,
+            "recall_0": 0.5588,
+            "recall_1": 0.8611
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.6375,
+          "se": 0.0506,
+          "n": 80,
+          "correct": 51,
+          "recall_0": 0.8,
+          "recall_1": 0.475,
+          "per_block_accuracy": {
+            "1": 0.6,
+            "2": 0.65,
+            "3": 0.6,
+            "4": 0.7
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.6,
+              "se": 0.0632,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 0.2,
+              "recall_1": 1.0
+            },
+            "own_ref": {
+              "ba": 0.6,
+              "se": 0.0632,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 1.0,
+              "recall_1": 0.2
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.55,
+              "se": 0.0962,
+              "n": 20,
+              "correct": 11,
+              "recall_0": 0.3,
+              "recall_1": 0.8
+            },
+            "own_ref": {
+              "ba": 0.5,
+              "se": 0.0894,
+              "n": 20,
+              "correct": 10,
+              "recall_0": 0.2,
+              "recall_1": 0.8
+            }
+          }
+        }
+      },
+      "c5_bipolar_bandpower": {
+        "description": "Reference-free: log Welch power of Cz-C3, Cz-C4, C3-C4 in 8-13 and 13-30 Hz over 0.5-4 s, centred on each day's (or block set's) mean, shrinkage LDA. No EA.",
+        "lobo_11_07": {
+          "ba": 0.4625,
+          "se": 0.041,
+          "n": 80,
+          "correct": 37,
+          "recall_0": 0.8,
+          "recall_1": 0.125,
+          "per_block_accuracy": {
+            "1": 0.25,
+            "2": 0.55,
+            "3": 0.45,
+            "4": 0.6
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.8125,
+          "se": 0.0436,
+          "n": 80,
+          "correct": 65,
+          "recall_0": 0.8,
+          "recall_1": 0.825,
+          "per_block_accuracy": {
+            "1": 0.8,
+            "2": 0.8,
+            "3": 0.85,
+            "4": 0.8
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.4875,
+            "se": 0.0518,
+            "n": 80,
+            "correct": 39,
+            "recall_0": 0.675,
+            "recall_1": 0.3
+          },
+          "own_ref": {
+            "ba": 0.4875,
+            "se": 0.0554,
+            "n": 80,
+            "correct": 39,
+            "recall_0": 0.55,
+            "recall_1": 0.425
+          },
+          "calib10": {
+            "ba": 0.5143,
+            "se": 0.0531,
+            "n": 70,
+            "correct": 36,
+            "recall_0": 0.7429,
+            "recall_1": 0.2857
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.625,
+            "se": 0.0541,
+            "n": 80,
+            "correct": 50,
+            "recall_0": 0.6,
+            "recall_1": 0.65
+          },
+          "own_ref": {
+            "ba": 0.625,
+            "se": 0.0505,
+            "n": 80,
+            "correct": 50,
+            "recall_0": 0.45,
+            "recall_1": 0.8
+          },
+          "calib10": {
+            "ba": 0.5931,
+            "se": 0.0514,
+            "n": 70,
+            "correct": 42,
+            "recall_0": 0.3529,
+            "recall_1": 0.8333
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.475,
+          "se": 0.0558,
+          "n": 80,
+          "correct": 38,
+          "recall_0": 0.475,
+          "recall_1": 0.475,
+          "per_block_accuracy": {
+            "1": 0.5,
+            "2": 0.5,
+            "3": 0.4,
+            "4": 0.5
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.4,
+              "se": 0.1,
+              "n": 20,
+              "correct": 8,
+              "recall_0": 0.2,
+              "recall_1": 0.6
+            },
+            "own_ref": {
+              "ba": 0.55,
+              "se": 0.1061,
+              "n": 20,
+              "correct": 11,
+              "recall_0": 0.7,
+              "recall_1": 0.4
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.65,
+              "se": 0.1061,
+              "n": 20,
+              "correct": 13,
+              "recall_0": 0.6,
+              "recall_1": 0.7
+            },
+            "own_ref": {
+              "ba": 0.65,
+              "se": 0.1061,
+              "n": 20,
+              "correct": 13,
+              "recall_0": 0.6,
+              "recall_1": 0.7
+            }
+          }
+        }
+      },
+      "c6_filterbank_ts": {
+        "description": "Filter bank 8-12, 12-16, 16-24, 24-30 Hz; EA and tangent space per band; 144 features; shrinkage LDA.",
+        "lobo_11_07": {
+          "ba": 0.7375,
+          "se": 0.049,
+          "n": 80,
+          "correct": 59,
+          "recall_0": 0.775,
+          "recall_1": 0.7,
+          "per_block_accuracy": {
+            "1": 0.75,
+            "2": 0.6,
+            "3": 0.85,
+            "4": 0.75
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.7875,
+          "se": 0.0457,
+          "n": 80,
+          "correct": 63,
+          "recall_0": 0.775,
+          "recall_1": 0.8,
+          "per_block_accuracy": {
+            "1": 0.9,
+            "2": 0.7,
+            "3": 0.75,
+            "4": 0.8
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.725,
+            "se": 0.0479,
+            "n": 80,
+            "correct": 58,
+            "recall_0": 0.85,
+            "recall_1": 0.6
+          },
+          "own_ref": {
+            "ba": 0.575,
+            "se": 0.0282,
+            "n": 80,
+            "correct": 46,
+            "recall_0": 0.15,
+            "recall_1": 1.0
+          },
+          "calib10": {
+            "ba": 0.5857,
+            "se": 0.0406,
+            "n": 70,
+            "correct": 41,
+            "recall_0": 0.2286,
+            "recall_1": 0.9429
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.7,
+            "se": 0.05,
+            "n": 80,
+            "correct": 56,
+            "recall_0": 0.6,
+            "recall_1": 0.8
+          },
+          "own_ref": {
+            "ba": 0.5,
+            "se": 0.0175,
+            "n": 80,
+            "correct": 40,
+            "recall_0": 0.025,
+            "recall_1": 0.975
+          },
+          "calib10": {
+            "ba": 0.7002,
+            "se": 0.0548,
+            "n": 70,
+            "correct": 49,
+            "recall_0": 0.7059,
+            "recall_1": 0.6944
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.5875,
+          "se": 0.0542,
+          "n": 80,
+          "correct": 47,
+          "recall_0": 0.675,
+          "recall_1": 0.5,
+          "per_block_accuracy": {
+            "1": 0.6,
+            "2": 0.6,
+            "3": 0.6,
+            "4": 0.55
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.6,
+              "se": 0.1,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 0.8,
+              "recall_1": 0.4
+            },
+            "own_ref": {
+              "ba": 0.65,
+              "se": 0.1061,
+              "n": 20,
+              "correct": 13,
+              "recall_0": 0.7,
+              "recall_1": 0.6
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.45,
+              "se": 0.1107,
+              "n": 20,
+              "correct": 9,
+              "recall_0": 0.5,
+              "recall_1": 0.4
+            },
+            "own_ref": {
+              "ba": 0.45,
+              "se": 0.1061,
+              "n": 20,
+              "correct": 9,
+              "recall_0": 0.3,
+              "recall_1": 0.6
+            }
+          }
+        }
+      },
+      "c7_physionet_pretrain": {
+        "description": "PhysioNet runs of the same pair on the same 8 channels (each subject EA-aligned), plus the S01 training trials weighted to equal total weight; tangent space on the pool; standardised logistic regression (C=1).",
+        "lobo_11_07": {
+          "ba": 0.725,
+          "se": 0.0496,
+          "n": 80,
+          "correct": 58,
+          "recall_0": 0.675,
+          "recall_1": 0.775,
+          "per_block_accuracy": {
+            "1": 0.65,
+            "2": 0.75,
+            "3": 0.7,
+            "4": 0.8
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.6375,
+          "se": 0.0523,
+          "n": 80,
+          "correct": 51,
+          "recall_0": 0.75,
+          "recall_1": 0.525,
+          "per_block_accuracy": {
+            "1": 0.75,
+            "2": 0.6,
+            "3": 0.55,
+            "4": 0.65
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.5875,
+            "se": 0.055,
+            "n": 80,
+            "correct": 47,
+            "recall_0": 0.6,
+            "recall_1": 0.575
+          },
+          "own_ref": {
+            "ba": 0.6125,
+            "se": 0.0545,
+            "n": 80,
+            "correct": 49,
+            "recall_0": 0.625,
+            "recall_1": 0.6
+          },
+          "calib10": {
+            "ba": 0.6286,
+            "se": 0.0568,
+            "n": 70,
+            "correct": 44,
+            "recall_0": 0.7143,
+            "recall_1": 0.5429
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.55,
+            "se": 0.0289,
+            "n": 80,
+            "correct": 44,
+            "recall_0": 0.975,
+            "recall_1": 0.125
+          },
+          "own_ref": {
+            "ba": 0.525,
+            "se": 0.0242,
+            "n": 80,
+            "correct": 42,
+            "recall_0": 0.075,
+            "recall_1": 0.975
+          },
+          "calib10": {
+            "ba": 0.5874,
+            "se": 0.0584,
+            "n": 70,
+            "correct": 41,
+            "recall_0": 0.6471,
+            "recall_1": 0.5278
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.5625,
+          "se": 0.0501,
+          "n": 80,
+          "correct": 45,
+          "recall_0": 0.775,
+          "recall_1": 0.35,
+          "per_block_accuracy": {
+            "1": 0.5,
+            "2": 0.65,
+            "3": 0.6,
+            "4": 0.5
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.55,
+              "se": 0.1107,
+              "n": 20,
+              "correct": 11,
+              "recall_0": 0.5,
+              "recall_1": 0.6
+            },
+            "own_ref": {
+              "ba": 0.55,
+              "se": 0.1061,
+              "n": 20,
+              "correct": 11,
+              "recall_0": 0.7,
+              "recall_1": 0.4
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.7,
+              "se": 0.1,
+              "n": 20,
+              "correct": 14,
+              "recall_0": 0.6,
+              "recall_1": 0.8
+            },
+            "own_ref": {
+              "ba": 0.65,
+              "se": 0.1012,
+              "n": 20,
+              "correct": 13,
+              "recall_0": 0.5,
+              "recall_1": 0.8
+            }
+          }
+        },
+        "diag_physionet_only": {
+          "on_11_07": {
+            "ba": 0.5375,
+            "se": 0.049,
+            "n": 80,
+            "correct": 43,
+            "recall_0": 0.775,
+            "recall_1": 0.3
+          },
+          "on_11_11": {
+            "ba": 0.375,
+            "se": 0.0541,
+            "n": 80,
+            "correct": 30,
+            "recall_0": 0.4,
+            "recall_1": 0.35
+          }
+        }
+      },
+      "c8a_fists_vs_rest": {
+        "description": "FISTS-slot imagery 1-3 s vs the same trials' fixation -2-0 s; EA, tangent space, shrinkage LDA. Early read for WP7.",
+        "lobo_11_07": {
+          "ba": 0.7625,
+          "se": 0.0474,
+          "n": 80,
+          "correct": 61,
+          "recall_0": 0.725,
+          "recall_1": 0.8,
+          "per_block_accuracy": {
+            "1": 0.7,
+            "2": 0.85,
+            "3": 0.7,
+            "4": 0.8
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.8125,
+          "se": 0.0434,
+          "n": 80,
+          "correct": 65,
+          "recall_0": 0.85,
+          "recall_1": 0.775,
+          "per_block_accuracy": {
+            "1": 0.75,
+            "2": 0.8,
+            "3": 0.9,
+            "4": 0.8
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.625,
+            "se": 0.0342,
+            "n": 80,
+            "correct": 50,
+            "recall_0": 0.25,
+            "recall_1": 1.0
+          },
+          "own_ref": {
+            "ba": 0.7875,
+            "se": 0.0455,
+            "n": 80,
+            "correct": 63,
+            "recall_0": 0.825,
+            "recall_1": 0.75
+          },
+          "calib10": {
+            "ba": 0.7286,
+            "se": 0.0518,
+            "n": 70,
+            "correct": 51,
+            "recall_0": 0.8286,
+            "recall_1": 0.6286
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.7,
+            "se": 0.0461,
+            "n": 80,
+            "correct": 56,
+            "recall_0": 0.9,
+            "recall_1": 0.5
+          },
+          "own_ref": {
+            "ba": 0.625,
+            "se": 0.0464,
+            "n": 80,
+            "correct": 50,
+            "recall_0": 0.375,
+            "recall_1": 0.875
+          },
+          "calib10": {
+            "ba": 0.5857,
+            "se": 0.0512,
+            "n": 70,
+            "correct": 41,
+            "recall_0": 0.3429,
+            "recall_1": 0.8286
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.7875,
+          "se": 0.0455,
+          "n": 80,
+          "correct": 63,
+          "recall_0": 0.825,
+          "recall_1": 0.75,
+          "per_block_accuracy": {
+            "1": 0.8,
+            "2": 0.9,
+            "3": 0.8,
+            "4": 0.65
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.5,
+              "se": 0.0894,
+              "n": 20,
+              "correct": 10,
+              "recall_0": 0.8,
+              "recall_1": 0.2
+            },
+            "own_ref": {
+              "ba": 0.65,
+              "se": 0.1061,
+              "n": 20,
+              "correct": 13,
+              "recall_0": 0.7,
+              "recall_1": 0.6
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.65,
+              "se": 0.1012,
+              "n": 20,
+              "correct": 13,
+              "recall_0": 0.8,
+              "recall_1": 0.5
+            },
+            "own_ref": {
+              "ba": 0.55,
+              "se": 0.0962,
+              "n": 20,
+              "correct": 11,
+              "recall_0": 0.3,
+              "recall_1": 0.8
+            }
+          }
+        }
+      },
+      "c8b_feet_vs_rest": {
+        "description": "FEET-slot imagery 1-3 s vs the same trials' fixation -2-0 s; as c8a.",
+        "lobo_11_07": {
+          "ba": 0.7,
+          "se": 0.0512,
+          "n": 80,
+          "correct": 56,
+          "recall_0": 0.675,
+          "recall_1": 0.725,
+          "per_block_accuracy": {
+            "1": 0.8,
+            "2": 0.7,
+            "3": 0.75,
+            "4": 0.55
+          }
+        },
+        "lobo_11_11": {
+          "ba": 0.85,
+          "se": 0.0398,
+          "n": 80,
+          "correct": 68,
+          "recall_0": 0.875,
+          "recall_1": 0.825,
+          "per_block_accuracy": {
+            "1": 0.85,
+            "2": 0.8,
+            "3": 0.85,
+            "4": 0.9
+          }
+        },
+        "cross_07_to_11": {
+          "train_ref": {
+            "ba": 0.6125,
+            "se": 0.049,
+            "n": 80,
+            "correct": 49,
+            "recall_0": 0.4,
+            "recall_1": 0.825
+          },
+          "own_ref": {
+            "ba": 0.6375,
+            "se": 0.0523,
+            "n": 80,
+            "correct": 51,
+            "recall_0": 0.525,
+            "recall_1": 0.75
+          },
+          "calib10": {
+            "ba": 0.6286,
+            "se": 0.0577,
+            "n": 70,
+            "correct": 44,
+            "recall_0": 0.6571,
+            "recall_1": 0.6
+          }
+        },
+        "cross_11_to_07": {
+          "train_ref": {
+            "ba": 0.65,
+            "se": 0.0415,
+            "n": 80,
+            "correct": 52,
+            "recall_0": 0.95,
+            "recall_1": 0.35
+          },
+          "own_ref": {
+            "ba": 0.625,
+            "se": 0.0445,
+            "n": 80,
+            "correct": 50,
+            "recall_0": 0.35,
+            "recall_1": 0.9
+          },
+          "calib10": {
+            "ba": 0.6571,
+            "se": 0.0453,
+            "n": 70,
+            "correct": 46,
+            "recall_0": 0.3714,
+            "recall_1": 0.9429
+          }
+        },
+        "diag_lobo_11_01_movement_fists_feet": {
+          "ba": 0.65,
+          "se": 0.0533,
+          "n": 80,
+          "correct": 52,
+          "recall_0": 0.65,
+          "recall_1": 0.65,
+          "per_block_accuracy": {
+            "1": 0.65,
+            "2": 0.65,
+            "3": 0.8,
+            "4": 0.5
+          }
+        },
+        "diag_11_01_movement_right_left": {
+          "18-21_to_18-43": {
+            "train_ref": {
+              "ba": 0.5,
+              "se": 0.0671,
+              "n": 20,
+              "correct": 10,
+              "recall_0": 0.9,
+              "recall_1": 0.1
+            },
+            "own_ref": {
+              "ba": 0.55,
+              "se": 0.0791,
+              "n": 20,
+              "correct": 11,
+              "recall_0": 0.9,
+              "recall_1": 0.2
+            }
+          },
+          "18-43_to_18-21": {
+            "train_ref": {
+              "ba": 0.7,
+              "se": 0.1025,
+              "n": 20,
+              "correct": 14,
+              "recall_0": 0.7,
+              "recall_1": 0.7
+            },
+            "own_ref": {
+              "ba": 0.6,
+              "se": 0.1072,
+              "n": 20,
+              "correct": 12,
+              "recall_0": 0.7,
+              "recall_1": 0.5
+            }
+          }
+        }
+      }
+    },
+    "seconds": 423
+  },
+  "participant_id": "S01",
+  "label": "wp3_offline_candidate_study",
+  "headline": false,
+  "note": "Development data only. No number here is a headline, no lock was created or replaced, and no held-out day chose a model. These scores shortlist pipelines for new recordings. With 80 trials one balanced accuracy has a standard error of about 0.055, so a gap under about 0.10 between two candidates is not evidence. 2026-11-11_09-48-20 included slight real movement on purpose.",
+  "scoring": {
+    "lobo": "leave-one-block-out within a day; held-out block uses the training blocks' alignment reference",
+    "train_ref": "train one day, test the other with the training day's alignment (what the saved lock does)",
+    "calib10": "test-day reference from its first 10 trials (labels unused), the other 70 scored; deployable",
+    "own_ref": "test-day reference from all its trials (labels unused); transductive",
+    "se": "standard error of balanced accuracy from the two class recalls"
+  },
+  "updated": "2026-11-13T09:37:31",
+  "physionet_check": {
+    "method": "WP3 Part B: which imagery pair and which 8-channel montage public data favours.\n\nNotebook 11 pipeline: Euclidean alignment per subject (unsupervised), Ledoit-Wolf\ncovariance, Riemannian tangent space, RBF SVM tuned over the write-up grid by\nbalanced accuracy with an inner GroupKFold(3) over subjects. Outer folds are\nsubject-independent, 5 folds, and identical for all four cells: subjects common\nto both pairs, sorted, fold = rank mod 5. Muscle ICA and the CSP screening step\nof notebook 11 are not applied (the Cyton apps do not apply them either), so\nnumbers are not the write-up's 0.638.\n\nSecondary, closer to a personal decoder: within each subject, leave-one-run-out\nover the three runs, tuned SVM, alignment reference from the training runs.",
+    "subjects": 109,
+    "skipped": {
+      "fists_feet": [],
+      "left_right": []
+    },
+    "fold_rule": "subjects common to both pairs, sorted by id, fold = rank mod 5",
+    "data_note": "Runs 6/10/14 from data/MNE-eegbci-data; runs 4/8/12 downloaded from physionet.org on 2026-11-13 into a scratch folder outside the repo.",
+    "cells": {
+      "fists_feet/cyton_eight": {
+        "pair": "fists_feet",
+        "classes": [
+          "FISTS",
+          "FEET"
+        ],
+        "runs": [
+          6,
+          10,
+          14
+        ],
+        "channels": [
+          "C3",
+          "Cz",
+          "C4",
+          "P3",
+          "Pz",
+          "P4",
+          "O1",
+          "O2"
+        ],
+        "trials": 4897,
+        "subject_independent": {
+          "mean": 0.632,
+          "sd_over_folds": 0.0321,
+          "pooled": 0.6316,
+          "folds": [
+            {
+              "fold": 0,
+              "balanced_accuracy": 0.5874,
+              "test_subjects": 22,
+              "params": {
+                "C": 1,
+                "gamma": 0.01
+              }
+            },
+            {
+              "fold": 1,
+              "balanced_accuracy": 0.6467,
+              "test_subjects": 22,
+              "params": {
+                "C": 0.1,
+                "gamma": "auto"
+              }
+            },
+            {
+              "fold": 2,
+              "balanced_accuracy": 0.6407,
+              "test_subjects": 22,
+              "params": {
+                "C": 1,
+                "gamma": 0.01
+              }
+            },
+            {
+              "fold": 3,
+              "balanced_accuracy": 0.6142,
+              "test_subjects": 22,
+              "params": {
+                "C": 0.1,
+                "gamma": "scale"
+              }
+            },
+            {
+              "fold": 4,
+              "balanced_accuracy": 0.6712,
+              "test_subjects": 21,
+              "params": {
+                "C": 0.1,
+                "gamma": 0.1
+              }
+            }
+          ]
+        },
+        "within_subject_leave_one_run_out": {
+          "mean": 0.6602,
+          "se_over_subjects": 0.0137,
+          "median": 0.664,
+          "share_at_or_above_0p70": 0.376,
+          "subjects": 109,
+          "per_subject": {
+            "1": 0.8899,
+            "2": 0.8244,
+            "3": 0.5714,
+            "4": 0.754,
+            "5": 0.665,
+            "6": 0.5089,
+            "7": 0.9111,
+            "8": 0.8429,
+            "9": 0.5326,
+            "10": 0.7796,
+            "11": 0.665,
+            "12": 0.7549,
+            "13": 0.6215,
+            "14": 0.5298,
+            "15": 0.8893,
+            "16": 0.506,
+            "17": 0.5179,
+            "18": 0.4634,
+            "19": 0.6196,
+            "20": 0.5593,
+            "21": 0.4583,
+            "22": 0.506,
+            "23": 0.6887,
+            "24": 0.4605,
+            "25": 0.7024,
+            "26": 0.631,
+            "27": 0.4447,
+            "28": 0.42,
+            "29": 0.7994,
+            "30": 0.4732,
+            "31": 0.5573,
+            "32": 0.7974,
+            "33": 0.7332,
+            "34": 0.9286,
+            "35": 0.9762,
+            "36": 0.6215,
+            "37": 0.5238,
+            "38": 0.5781,
+            "39": 0.4872,
+            "40": 0.6038,
+            "41": 0.6818,
+            "42": 0.9345,
+            "43": 0.8893,
+            "44": 0.8429,
+            "45": 0.4821,
+            "46": 0.6206,
+            "47": 0.4901,
+            "48": 0.7708,
+            "49": 0.7589,
+            "50": 0.6905,
+            "51": 0.5476,
+            "52": 0.7332,
+            "53": 0.7105,
+            "54": 0.6897,
+            "55": 0.8666,
+            "56": 0.7777,
+            "57": 0.5781,
+            "58": 0.7767,
+            "59": 0.4684,
+            "60": 0.6845,
+            "61": 0.4494,
+            "62": 0.8419,
+            "63": 0.6018,
+            "64": 0.5595,
+            "65": 0.6423,
+            "66": 0.7312,
+            "67": 0.5978,
+            "68": 0.5306,
+            "69": 0.668,
+            "70": 0.8903,
+            "71": 0.7332,
+            "72": 0.8571,
+            "73": 0.7143,
+            "74": 0.4762,
+            "75": 0.7321,
+            "76": 0.4762,
+            "77": 0.665,
+            "78": 0.4219,
+            "79": 0.4048,
+            "80": 0.7827,
+            "81": 0.6018,
+            "82": 0.6875,
+            "83": 0.7095,
+            "84": 0.4664,
+            "85": 0.9111,
+            "86": 0.9583,
+            "87": 0.6472,
+            "88": 0.4735,
+            "89": 0.5952,
+            "90": 0.6245,
+            "91": 0.5356,
+            "92": 0.5963,
+            "93": 0.8221,
+            "94": 0.664,
+            "95": 0.7125,
+            "96": 0.6339,
+            "97": 0.4674,
+            "98": 0.6845,
+            "99": 0.6042,
+            "100": 0.9167,
+            "101": 0.6577,
+            "102": 0.7208,
+            "103": 0.5978,
+            "104": 0.8676,
+            "105": 0.7292,
+            "106": 0.5978,
+            "107": 0.5771,
+            "108": 0.667,
+            "109": 0.668
+          }
+        }
+      },
+      "fists_feet/motor_eight": {
+        "pair": "fists_feet",
+        "classes": [
+          "FISTS",
+          "FEET"
+        ],
+        "runs": [
+          6,
+          10,
+          14
+        ],
+        "channels": [
+          "C3",
+          "Cz",
+          "C4",
+          "FC1",
+          "FC2",
+          "CP1",
+          "CP2",
+          "Pz"
+        ],
+        "trials": 4897,
+        "subject_independent": {
+          "mean": 0.6455,
+          "sd_over_folds": 0.0395,
+          "pooled": 0.6451,
+          "folds": [
+            {
+              "fold": 0,
+              "balanced_accuracy": 0.6003,
+              "test_subjects": 22,
+              "params": {
+                "C": 1,
+                "gamma": "auto"
+              }
+            },
+            {
+              "fold": 1,
+              "balanced_accuracy": 0.6436,
+              "test_subjects": 22,
+              "params": {
+                "C": 1,
+                "gamma": "auto"
+              }
+            },
+            {
+              "fold": 2,
+              "balanced_accuracy": 0.6637,
+              "test_subjects": 22,
+              "params": {
+                "C": 1,
+                "gamma": "auto"
+              }
+            },
+            {
+              "fold": 3,
+              "balanced_accuracy": 0.6184,
+              "test_subjects": 22,
+              "params": {
+                "C": 100,
+                "gamma": 0.01
+              }
+            },
+            {
+              "fold": 4,
+              "balanced_accuracy": 0.7014,
+              "test_subjects": 21,
+              "params": {
+                "C": 0.1,
+                "gamma": "scale"
+              }
+            }
+          ]
+        },
+        "within_subject_leave_one_run_out": {
+          "mean": 0.6435,
+          "se_over_subjects": 0.0147,
+          "median": 0.6111,
+          "share_at_or_above_0p70": 0.303,
+          "subjects": 109,
+          "per_subject": {
+            "1": 0.9762,
+            "2": 0.8571,
+            "3": 0.4851,
+            "4": 0.7342,
+            "5": 0.5306,
+            "6": 0.5375,
+            "7": 0.9328,
+            "8": 0.9555,
+            "9": 0.6383,
+            "10": 0.7757,
+            "11": 0.6443,
+            "12": 0.667,
+            "13": 0.754,
+            "14": 0.5565,
+            "15": 0.9338,
+            "16": 0.4702,
+            "17": 0.494,
+            "18": 0.4634,
+            "19": 0.667,
+            "20": 0.4664,
+            "21": 0.5298,
+            "22": 0.5298,
+            "23": 0.6453,
+            "24": 0.5563,
+            "25": 0.9315,
+            "26": 0.5685,
+            "27": 0.4595,
+            "28": 0.4615,
+            "29": 0.8449,
+            "30": 0.5179,
+            "31": 0.6907,
+            "32": 0.6008,
+            "33": 0.7796,
+            "34": 0.881,
+            "35": 0.9762,
+            "36": 0.5069,
+            "37": 0.4286,
+            "38": 0.5059,
+            "39": 0.5543,
+            "40": 0.5119,
+            "41": 0.5227,
+            "42": 0.9345,
+            "43": 0.8883,
+            "44": 0.7767,
+            "45": 0.4732,
+            "46": 0.5781,
+            "47": 0.4644,
+            "48": 0.8155,
+            "49": 0.6667,
+            "50": 0.7202,
+            "51": 0.3869,
+            "52": 0.7767,
+            "53": 0.503,
+            "54": 0.667,
+            "55": 0.9121,
+            "56": 0.7994,
+            "57": 0.5998,
+            "58": 0.7075,
+            "59": 0.5267,
+            "60": 0.747,
+            "61": 0.5357,
+            "62": 0.913,
+            "63": 0.4881,
+            "64": 0.6277,
+            "65": 0.6877,
+            "66": 0.4644,
+            "67": 0.5791,
+            "68": 0.4654,
+            "69": 0.665,
+            "70": 0.9328,
+            "71": 0.7332,
+            "72": 0.9286,
+            "73": 0.6905,
+            "74": 0.5238,
+            "75": 0.5268,
+            "76": 0.5714,
+            "77": 0.5563,
+            "78": 0.3765,
+            "79": 0.5923,
+            "80": 0.628,
+            "81": 0.6225,
+            "82": 0.5714,
+            "83": 0.753,
+            "84": 0.6858,
+            "85": 0.8449,
+            "86": 0.869,
+            "87": 0.6423,
+            "88": 0.4932,
+            "89": 0.6488,
+            "90": 0.5158,
+            "91": 0.6433,
+            "92": 0.487,
+            "93": 0.8439,
+            "94": 0.8004,
+            "95": 0.7549,
+            "96": 0.5238,
+            "97": 0.5524,
+            "98": 0.5952,
+            "99": 0.5982,
+            "100": 0.6111,
+            "101": 0.5506,
+            "102": 0.5108,
+            "103": 0.668,
+            "104": 0.5741,
+            "105": 0.6577,
+            "106": 0.6443,
+            "107": 0.5968,
+            "108": 0.42,
+            "109": 0.4842
+          }
+        }
+      },
+      "left_right/cyton_eight": {
+        "pair": "left_right",
+        "classes": [
+          "RIGHT",
+          "LEFT"
+        ],
+        "runs": [
+          4,
+          8,
+          12
+        ],
+        "channels": [
+          "C3",
+          "Cz",
+          "C4",
+          "P3",
+          "Pz",
+          "P4",
+          "O1",
+          "O2"
+        ],
+        "trials": 4898,
+        "subject_independent": {
+          "mean": 0.6336,
+          "sd_over_folds": 0.022,
+          "pooled": 0.6335,
+          "folds": [
+            {
+              "fold": 0,
+              "balanced_accuracy": 0.6185,
+              "test_subjects": 22,
+              "params": {
+                "C": 10,
+                "gamma": "auto"
+              }
+            },
+            {
+              "fold": 1,
+              "balanced_accuracy": 0.659,
+              "test_subjects": 22,
+              "params": {
+                "C": 1,
+                "gamma": "auto"
+              }
+            },
+            {
+              "fold": 2,
+              "balanced_accuracy": 0.6046,
+              "test_subjects": 22,
+              "params": {
+                "C": 10,
+                "gamma": 0.01
+              }
+            },
+            {
+              "fold": 3,
+              "balanced_accuracy": 0.638,
+              "test_subjects": 22,
+              "params": {
+                "C": 0.1,
+                "gamma": "scale"
+              }
+            },
+            {
+              "fold": 4,
+              "balanced_accuracy": 0.6479,
+              "test_subjects": 21,
+              "params": {
+                "C": 1,
+                "gamma": "auto"
+              }
+            }
+          ]
+        },
+        "within_subject_leave_one_run_out": {
+          "mean": 0.5905,
+          "se_over_subjects": 0.0142,
+          "median": 0.5514,
+          "share_at_or_above_0p70": 0.284,
+          "subjects": 109,
+          "per_subject": {
+            "1": 0.7549,
+            "2": 0.7322,
+            "3": 0.5978,
+            "4": 0.8004,
+            "5": 0.5833,
+            "6": 0.4345,
+            "7": 0.8646,
+            "8": 0.5514,
+            "9": 0.5982,
+            "10": 0.4405,
+            "11": 0.6877,
+            "12": 0.4286,
+            "13": 0.7105,
+            "14": 0.4832,
+            "15": 0.7322,
+            "16": 0.5296,
+            "17": 0.4901,
+            "18": 0.4862,
+            "19": 0.6008,
+            "20": 0.4872,
+            "21": 0.5565,
+            "22": 0.5296,
+            "23": 0.6186,
+            "24": 0.4901,
+            "25": 0.5128,
+            "26": 0.7173,
+            "27": 0.4891,
+            "28": 0.4239,
+            "29": 0.9328,
+            "30": 0.3542,
+            "31": 0.7757,
+            "32": 0.7292,
+            "33": 0.6453,
+            "34": 0.8117,
+            "35": 0.4852,
+            "36": 0.4684,
+            "37": 0.4838,
+            "38": 0.5563,
+            "39": 0.6008,
+            "40": 0.5,
+            "41": 0.4689,
+            "42": 0.8893,
+            "43": 0.665,
+            "44": 0.7332,
+            "45": 0.4209,
+            "46": 0.4852,
+            "47": 0.5119,
+            "48": 0.8429,
+            "49": 0.7559,
+            "50": 0.4901,
+            "51": 0.4554,
+            "52": 0.7054,
+            "53": 0.9555,
+            "54": 0.8903,
+            "55": 0.7549,
+            "56": 0.8449,
+            "57": 0.6101,
+            "58": 0.5179,
+            "59": 0.506,
+            "60": 0.7302,
+            "61": 0.4852,
+            "62": 0.8251,
+            "63": 0.5296,
+            "64": 0.5528,
+            "65": 0.5179,
+            "66": 0.4862,
+            "67": 0.6038,
+            "68": 0.4911,
+            "69": 0.4792,
+            "70": 0.7105,
+            "71": 0.7777,
+            "72": 0.9069,
+            "73": 0.619,
+            "74": 0.4838,
+            "75": 0.4634,
+            "76": 0.5476,
+            "77": 0.4673,
+            "78": 0.5356,
+            "79": 0.4872,
+            "80": 0.5968,
+            "81": 0.4822,
+            "82": 0.6166,
+            "83": 0.5761,
+            "84": 0.6196,
+            "85": 0.8221,
+            "86": 0.7115,
+            "87": 0.4862,
+            "88": 0.5086,
+            "89": 0.4256,
+            "90": 0.5089,
+            "91": 0.4397,
+            "92": 0.4556,
+            "93": 0.7549,
+            "94": 0.8903,
+            "95": 0.4812,
+            "96": 0.247,
+            "97": 0.5761,
+            "98": 0.4674,
+            "99": 0.3745,
+            "100": 0.3333,
+            "101": 0.5731,
+            "102": 0.4286,
+            "103": 0.7312,
+            "104": 0.7381,
+            "105": 0.4427,
+            "106": 0.622,
+            "107": 0.4702,
+            "108": 0.5968,
+            "109": 0.5109
+          }
+        }
+      },
+      "left_right/motor_eight": {
+        "pair": "left_right",
+        "classes": [
+          "RIGHT",
+          "LEFT"
+        ],
+        "runs": [
+          4,
+          8,
+          12
+        ],
+        "channels": [
+          "C3",
+          "Cz",
+          "C4",
+          "FC1",
+          "FC2",
+          "CP1",
+          "CP2",
+          "Pz"
+        ],
+        "trials": 4898,
+        "subject_independent": {
+          "mean": 0.6456,
+          "sd_over_folds": 0.022,
+          "pooled": 0.6456,
+          "folds": [
+            {
+              "fold": 0,
+              "balanced_accuracy": 0.6232,
+              "test_subjects": 22,
+              "params": {
+                "C": 1,
+                "gamma": 0.1
+              }
+            },
+            {
+              "fold": 1,
+              "balanced_accuracy": 0.6751,
+              "test_subjects": 22,
+              "params": {
+                "C": 100,
+                "gamma": 0.01
+              }
+            },
+            {
+              "fold": 2,
+              "balanced_accuracy": 0.6246,
+              "test_subjects": 22,
+              "params": {
+                "C": 1,
+                "gamma": 0.01
+              }
+            },
+            {
+              "fold": 3,
+              "balanced_accuracy": 0.6563,
+              "test_subjects": 22,
+              "params": {
+                "C": 0.1,
+                "gamma": "scale"
+              }
+            },
+            {
+              "fold": 4,
+              "balanced_accuracy": 0.6489,
+              "test_subjects": 21,
+              "params": {
+                "C": 0.1,
+                "gamma": 0.1
+              }
+            }
+          ]
+        },
+        "within_subject_leave_one_run_out": {
+          "mean": 0.5901,
+          "se_over_subjects": 0.0139,
+          "median": 0.5714,
+          "share_at_or_above_0p70": 0.183,
+          "subjects": 109,
+          "per_subject": {
+            "1": 0.5514,
+            "2": 0.6887,
+            "3": 0.4595,
+            "4": 0.7777,
+            "5": 0.4881,
+            "6": 0.5446,
+            "7": 0.8192,
+            "8": 0.4644,
+            "9": 0.6012,
+            "10": 0.5774,
+            "11": 0.4684,
+            "12": 0.5685,
+            "13": 0.6186,
+            "14": 0.5089,
+            "15": 0.7984,
+            "16": 0.5089,
+            "17": 0.4872,
+            "18": 0.4891,
+            "19": 0.5069,
+            "20": 0.6196,
+            "21": 0.4405,
+            "22": 0.5741,
+            "23": 0.6196,
+            "24": 0.6028,
+            "25": 0.3538,
+            "26": 0.6964,
+            "27": 0.6038,
+            "28": 0.5603,
+            "29": 0.9773,
+            "30": 0.506,
+            "31": 0.8211,
+            "32": 0.7173,
+            "33": 0.6225,
+            "34": 0.8842,
+            "35": 0.6433,
+            "36": 0.3804,
+            "37": 0.4426,
+            "38": 0.5109,
+            "39": 0.6008,
+            "40": 0.5714,
+            "41": 0.5259,
+            "42": 0.913,
+            "43": 0.8192,
+            "44": 0.6907,
+            "45": 0.5079,
+            "46": 0.4397,
+            "47": 0.5506,
+            "48": 0.6413,
+            "49": 0.8211,
+            "50": 0.664,
+            "51": 0.4077,
+            "52": 0.6339,
+            "53": 0.5524,
+            "54": 0.5988,
+            "55": 0.8202,
+            "56": 0.663,
+            "57": 0.4048,
+            "58": 0.6012,
+            "59": 0.4435,
+            "60": 0.8231,
+            "61": 0.7352,
+            "62": 0.9111,
+            "63": 0.4387,
+            "64": 0.5383,
+            "65": 0.4494,
+            "66": 0.4427,
+            "67": 0.4852,
+            "68": 0.6008,
+            "69": 0.5357,
+            "70": 0.6917,
+            "71": 0.8241,
+            "72": 0.8831,
+            "73": 0.5714,
+            "74": 0.5054,
+            "75": 0.7125,
+            "76": 0.5,
+            "77": 0.4673,
+            "78": 0.4664,
+            "79": 0.5978,
+            "80": 0.5267,
+            "81": 0.5079,
+            "82": 0.5316,
+            "83": 0.6917,
+            "84": 0.6215,
+            "85": 0.9348,
+            "86": 0.666,
+            "87": 0.582,
+            "88": 0.4033,
+            "89": 0.619,
+            "90": 0.6433,
+            "91": 0.5484,
+            "92": 0.4722,
+            "93": 0.7549,
+            "94": 0.9338,
+            "95": 0.5791,
+            "96": 0.4881,
+            "97": 0.4615,
+            "98": 0.6393,
+            "99": 0.3785,
+            "100": 0.2222,
+            "101": 0.4872,
+            "102": 0.4762,
+            "103": 0.6235,
+            "104": 0.5,
+            "105": 0.4941,
+            "106": 0.5,
+            "107": 0.4405,
+            "108": 0.5988,
+            "109": 0.4377
+          }
+        }
+      }
+    },
+    "within_subject_paired_differences": {
+      "fists_feet/cyton_eight minus left_right/cyton_eight": {
+        "mean_difference": 0.0697,
+        "se": 0.0138,
+        "subjects_a_better": 71,
+        "subjects_b_better": 38,
+        "subjects": 109
+      },
+      "fists_feet/motor_eight minus left_right/motor_eight": {
+        "mean_difference": 0.0534,
+        "se": 0.0128,
+        "subjects_a_better": 73,
+        "subjects_b_better": 36,
+        "subjects": 109
+      },
+      "fists_feet/cyton_eight minus fists_feet/motor_eight": {
+        "mean_difference": 0.0168,
+        "se": 0.0098,
+        "subjects_a_better": 54,
+        "subjects_b_better": 51,
+        "subjects": 109
+      },
+      "left_right/cyton_eight minus left_right/motor_eight": {
+        "mean_difference": 0.0004,
+        "se": 0.0109,
+        "subjects_a_better": 52,
+        "subjects_b_better": 54,
+        "subjects": 109
+      }
+    },
+    "seconds": 846
+  }
+}

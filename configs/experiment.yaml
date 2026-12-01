@@ -1,0 +1,45 @@
+# Named presets are the scientific definitions. A normal Start does not rewrite
+# this file. Save as default writes only ui_defaults.
+timing:
+  fixation_s: 2.0
+  imagery_s: 4.0
+  rest_s: 2.0
+  baseline_pre_s: 30.0
+  baseline_post_s: 15.0
+alpha_check_s: 20.0
+# Tones, as [frequency Hz, milliseconds] steps, so a cue can be followed with the
+# eyes closed. close = one long low tone, open = two short high tones,
+# look = one short high tone, end = rising tones when the recording is done.
+# cue / stop mark the start and end of every imagery or movement window, the
+# same tone for both classes, and the demo plays them at the same moments.
+sounds:
+  enabled: true
+  tones:
+    close: [[400, 500]]
+    open: [[1000, 120], [1000, 120]]
+    look: [[1000, 120]]
+    end: [[800, 120], [1000, 120], [1200, 200]]
+    cue: [[1000, 120]]
+    stop: [[600, 200]]
+bounds:
+  trials_per_class_per_block_min: 1
+  trials_per_class_per_block_max: 20
+  n_blocks_min: 1
+  n_blocks_max: 8
+  total_per_class_max: 100
+  max_run: 3
+  headline_total_per_class_min: 40
+presets:
+  debug:
+    n_blocks: 1
+    trials_per_class_per_block: 10
+  study:
+    n_blocks: 4
+    trials_per_class_per_block: 10
+  extended:
+    n_blocks: 6
+    trials_per_class_per_block: 10
+ui_defaults:
+  session_type: study
+  n_blocks: 4
+  trials_per_class_per_block: 10
